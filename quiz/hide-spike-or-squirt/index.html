@@ -85,6 +85,9 @@
   .btn:disabled { opacity: .45; cursor: default; }
   .row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 18px; }
   .parentlink { margin-top: 22px; text-align: center; }
+  .watch { display: flex; justify-content: center; margin: 0 0 16px; }
+  .btn.red { background: #E53935; color: #fff; box-shadow: 0 4px 0 #A82623; text-decoration: none; }
+  .btn.red:active { transform: translateY(3px); box-shadow: 0 1px 0 #A82623; }
 
   /* play */
   .bar { height: 14px; background: #EDE7DA; border-radius: 999px; overflow: hidden; margin: 6px 0 16px; }
@@ -229,6 +232,7 @@
       <p>Pick a level and win up to <b>3 stars</b> in each. You can play a level again to beat your score!</p>
     </div>
     <div class="safety hidden" id="hSafety"></div>
+    <div class="watch hidden" id="watchFirst"><a class="btn red" id="watchFirstLink" target="_blank" rel="noopener">▶ Watch the lesson first</a></div>
     <div class="grid" id="levels"></div>
     <div class="parentlink">
       <button class="btn ghost" id="toParent">👨‍👩‍👧 Parent corner: see answers</button>
@@ -259,6 +263,7 @@
         <button class="btn ghost" id="again">↻ Play again</button>
         <button class="btn primary" id="nextLvl">Next level →</button>
       </div>
+      <div class="row hidden" id="watchAgain"><a class="btn red" id="watchAgainLink" target="_blank" rel="noopener">▶ Watch the video again</a></div>
       <div class="row"><button class="btn ghost" id="toMap">🗺️ All levels</button></div>
     </div>
   </section>
@@ -363,6 +368,7 @@ const QUIZ = {"id": "adaptations-hide-spike-or-squirt", "title": "Hide, Spike or
     $("hSub").textContent = QUIZ.subtitle || "";
     $("hMascot").textContent = QUIZ.mascot || "🌟";
     if (QUIZ.safety) { $("hSafety").textContent = "⚠️ " + QUIZ.safety; $("hSafety").classList.remove("hidden"); }
+    if (QUIZ.video) { $("watchFirstLink").href = QUIZ.video; $("watchFirst").classList.remove("hidden"); }
     if (QUIZ.more) { $("moreLink").href = QUIZ.more; $("moreLink").classList.remove("hidden"); }
     $("starTotal").textContent = "⭐ " + totalStars() + " / " + levels.length * 3;
     const g = $("levels"); g.innerHTML = "";
@@ -577,6 +583,7 @@ const QUIZ = {"id": "adaptations-hide-spike-or-squirt", "title": "Hide, Spike or
     $("eStars").textContent = starStr(stars);
     $("eScore").textContent = "You scored " + score + " out of " + total;
     $("eCheer").textContent = stars === 3 ? "Star scientist! Amazing work!" : stars === 2 ? "Great going! Nearly perfect." : stars === 1 ? "Good try! Play again to win more stars." : "Watch the video again, then try once more. You can do it!";
+    if (QUIZ.video) { $("watchAgainLink").href = QUIZ.video; $("watchAgain").classList.toggle("hidden", stars >= 2); }
     const nxt = cur.li + 1 < levels.length;
     $("nextLvl").classList.toggle("hidden", !nxt);
     $("nextLvl").onclick = () => startLevel(cur.li + 1);
