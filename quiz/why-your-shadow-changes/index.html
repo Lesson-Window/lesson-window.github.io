@@ -424,8 +424,14 @@ const QUIZ = {"id": "our-sky-why-your-shadow-changes", "title": "Why does your s
 
     if (lv.type === "mcq" || lv.type === "tf") {
       st.appendChild(el("p", "q", it.q));
-      const opts = lv.type === "tf" ? ["True", "False"] : it.options;
-      const rightIdx = lv.type === "tf" ? (it.answer ? 0 : 1) : it.answer;
+      // MCQ options are shuffled each time so the right answer isn't always in the same place.
+      let opts, rightIdx;
+      if (lv.type === "tf") { opts = ["True", "False"]; rightIdx = it.answer ? 0 : 1; }
+      else {
+        const order = it.keepOrder ? it.options.map((_, k) => k) : shuffle(it.options.map((_, k) => k));
+        opts = order.map((k) => it.options[k]);
+        rightIdx = order.indexOf(it.answer);
+      }
       const wrap = el("div", "opts" + (lv.type === "tf" ? " two" : ""));
       const btns = opts.map((o, oi) => {
         const b = el("button", "opt" + (lv.type === "tf" ? " tf" : ""), lv.type === "tf" ? (oi === 0 ? "👍 True" : "👎 False") : o);
