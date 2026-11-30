@@ -1,6 +1,6 @@
 # Lesson Window · Practice quizzes
 
-Free interactive quizzes that go with the Lesson Window videos: https://lesson-window.github.io/
+Free interactive quizzes that go with the Lesson Window videos: https://lessonwindow.com/
 
 © 2026 Lesson Window. All rights reserved.
 
