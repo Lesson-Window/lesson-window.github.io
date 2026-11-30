@@ -38,6 +38,7 @@
   .parents b { color:var(--navy); }
   .parents p { margin:4px 0 12px; font-size:16px; }
   a.wa { display:inline-block; padding:10px 16px; border-radius:14px; background:#1FA855; color:#fff; font-weight:800; text-decoration:none; }
+  /* lw:hero */
   /* hero + links (30 Nov): banner look from brand/channel/banner.html, as live HTML */
   .hero { position:relative; background:#FEFAF1; overflow:hidden; }
   .hero svg { display:block; width:100%; }
@@ -56,6 +57,18 @@
   .links a.yt { background:#E53935; } .links a.pl { background:var(--navy); }
   nav.foot { margin-top:28px; display:flex; flex-wrap:wrap; gap:6px 16px; font-weight:700; font-size:15px; }
   nav.foot a { color:var(--navy); text-decoration:none; }
+  /* /lw:hero */
+  /* lw:thumb */
+  a.vid .wt { margin-left:6px; }
+  a.q img.th { width:120px; height:68px; object-fit:cover; border-radius:10px; flex:none; background:#E2E8F0; }
+  @media (max-width:520px) {
+    a.q { gap:10px; padding:10px 12px; font-size:16px; }
+    a.q img.th { width:84px; height:47px; border-radius:8px; }
+    a.q small { font-size:13px; }
+    a.vid { padding:0 14px; font-size:20px; }
+    a.vid .wt { display:none; }
+  }
+  /* /lw:thumb */
 </style>
 </head>
 <body>
