@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Practice quizzes · Lesson Window</title>
+<meta name="description" content="Free quiz games, worksheets and short animated lessons for curious kids. Every lesson opens a window to the world.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lesson Window">
+<meta property="og:title" content="Practice quizzes · Lesson Window">
+<meta property="og:description" content="Free quiz games and worksheets for every Lesson Window video. No sign-up needed.">
+<meta property="og:url" content="https://lessonwindow.com/">
+<meta property="og:image" content="https://lessonwindow.com/assets/share-1200x630.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <style>
   :root { --ink:#1E293B; --navy:#1E2A4A; --orange:#E8822A; --cream:#FAF8F2; --line:#E2E8F0; --muted:#64748B; }
   * { box-sizing: border-box; }
@@ -28,17 +38,44 @@
   .parents b { color:var(--navy); }
   .parents p { margin:4px 0 12px; font-size:16px; }
   a.wa { display:inline-block; padding:10px 16px; border-radius:14px; background:#1FA855; color:#fff; font-weight:800; text-decoration:none; }
+  /* hero + links (30 Nov): banner look from brand/channel/banner.html, as live HTML */
+  .hero { position:relative; background:#FEFAF1; overflow:hidden; }
+  .hero svg { display:block; width:100%; }
+  .hero .sky { height:46px; }
+  .hero .hills { height:58px; }
+  .hero-in { position:relative; max-width:760px; margin:0 auto; padding:12px 16px 10px; display:flex; align-items:center; gap:18px; }
+  .hero-in a { display:flex; align-items:center; gap:18px; text-decoration:none; }
+  .hero .logo { width:104px; height:104px; border-radius:50%; flex:none; box-shadow:0 4px 10px rgba(59,47,26,.18); }
+  .hero .badge { display:inline-block; padding:3px 11px; border-radius:999px; background:#FBE3D9; color:#9A3E22; font-weight:800; font-size:11px; letter-spacing:.14em; text-transform:uppercase; margin-bottom:6px; }
+  .hero .name { font-size:38px; font-weight:800; color:#1E293B; line-height:1.02; letter-spacing:-.5px; }
+  .hero .tag { color:#1F6F78; font-weight:700; font-size:17px; margin-top:5px; }
+  .hero .stars { position:absolute; inset:0; pointer-events:none; }
+  @media (max-width:520px) { .hero .logo { width:76px; height:76px; } .hero .name { font-size:28px; } .hero .tag { font-size:14px; } .hero-in, .hero-in a { gap:12px; } .hero .stars { display:none; } }
+  .links { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 18px; }
+  .links a { display:inline-flex; align-items:center; gap:6px; padding:10px 14px; border-radius:14px; color:#fff; font-weight:800; font-size:16px; text-decoration:none; }
+  .links a.yt { background:#E53935; } .links a.pl { background:var(--navy); }
+  nav.foot { margin-top:28px; display:flex; flex-wrap:wrap; gap:6px 16px; font-weight:700; font-size:15px; }
+  nav.foot a { color:var(--navy); text-decoration:none; }
 </style>
 </head>
 <body>
+<header class="hero">
+<svg class="sky" viewBox="0 0 2560 250" preserveAspectRatio="none" aria-hidden="true"><path fill="#1F6F78" d="M0 0 H2560 V170 C2300 230 2050 160 1800 200 S1250 250 1000 190 S450 160 220 215 S40 200 0 190Z"/><path fill="#2E8A8F" d="M0 0 H2560 V95 C2280 150 2000 90 1760 120 S1220 160 980 110 S420 90 200 135 S40 120 0 110Z"/></svg>
+<div class="hero-in">
+<svg class="stars" viewBox="0 0 760 130" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g fill="#C9A24A"><path d="M560 18l4 9 10 1-8 6 3 10-9-5-9 5 3-10-8-6 10-1z"/><path d="M700 40l3 6 7 1-5 4 2 7-7-4-6 4 2-7-5-4 7-1z"/><path d="M640 92l3 6 7 1-5 4 2 7-7-4-6 4 2-7-5-4 7-1z"/><path d="M735 100l2 5 5 0-4 3 1 5-4-3-5 3 2-5-4-3 5 0z"/></g></svg>
+<a href="./"><img class="logo" src="/assets/logo-256.png" width="104" height="104" alt="Lesson Window logo"><span><span class="badge">Beyond the textbook</span><span class="name" style="display:block">Lesson Window</span><span class="tag" style="display:block">Every lesson opens a window to the world</span></span></a>
+</div>
+<svg class="hills" viewBox="0 1060 2560 380" preserveAspectRatio="none" aria-hidden="true"><path fill="#7CC3BE" d="M0 1180 C300 1090 520 1150 760 1110 S1240 1040 1500 1120 S2050 1060 2300 1110 S2500 1090 2560 1080 V1440 H0Z"/><path fill="#EE8B6E" d="M0 1250 C260 1180 480 1230 700 1200 S1150 1150 1420 1215 S1900 1170 2180 1210 S2460 1190 2560 1170 V1440 H0Z"/><path fill="#7FA35A" d="M0 1310 C320 1250 600 1300 900 1280 S1460 1240 1760 1300 S2300 1260 2560 1270 V1440 H0Z"/><path fill="#5E8A43" d="M0 1380 C400 1340 760 1380 1180 1360 S1960 1330 2560 1365 V1440 H0Z"/></svg>
+</header>
 <div class="wrap">
-  <div class="brand">Lesson Window</div>
   <h1>Practice quizzes</h1>
   <p>Free, fun quizzes to go with our videos. Play on any phone or computer. No sign-up needed.</p>
+  <div class="links"><a class="yt" href="https://www.youtube.com/@lessonwindow" target="_blank" rel="noopener">▶ Watch on YouTube</a><a class="pl" href="https://www.youtube.com/playlist?list=PLYKCL8Ki0hDI" target="_blank" rel="noopener">📚 Full Course playlist</a></div>
   <h2>Pick a subject</h2>
   <a class="q" href="primary-science/"><span class="i">🔬</span><span>Primary Science<small>2 chapters · 10 quizzes · 816 questions</small></span></a>
 
   <div class="parents"><b>For parents and teachers</b><p>Get new lessons, quizzes and worksheets on WhatsApp. Your number stays private.</p><a class="wa" href="https://whatsapp.com/channel/0029VbEu40A2phHKtlnTl51S" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+  <nav class="foot"><a href="./">🎮 All quizzes</a><a href="https://www.youtube.com/@lessonwindow" target="_blank" rel="noopener">▶ YouTube channel</a><a href="https://www.youtube.com/playlist?list=PLYKCL8Ki0hDI" target="_blank" rel="noopener">📚 Full Course playlist</a><a href="https://whatsapp.com/channel/0029VbEu40A2phHKtlnTl51S" target="_blank" rel="noopener">💬 WhatsApp for parents</a></nav>
 
   <footer>Scores are saved only in your own browser. Nothing is collected or sent anywhere.<br>© 2026 Lesson Window. All rights reserved. Please share the link, not copies of these pages.</footer>
 </div>
