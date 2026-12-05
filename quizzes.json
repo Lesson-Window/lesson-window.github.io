@@ -221,6 +221,19 @@
   "thumb": "/assets/thumbs/eggs-without-a-nest-fish-and-reptiles.jpg"
  },
  {
+  "slug": "born-alive-mammals-and-marsupials",
+  "review": false,
+  "title": "Born Alive: Mammals and Marsupials",
+  "video": "",
+  "pdf": "https://drive.google.com/drive/folders/1pCT6-4QqVQVLwde0P27HRvw2xDb522gd?usp=sharing",
+  "mascot": "🦘",
+  "chapter": "Reproduction in Animals",
+  "levels": 5,
+  "items": 46,
+  "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/04-mammals-and-marsupials/videos/01-born-alive-mammals-and-marsupials",
+  "thumb": "/assets/thumbs/born-alive-mammals-and-marsupials.jpg"
+ },
+ {
   "slug": "reproduction-chapter-revision",
   "review": true,
   "title": "Reproduction in Animals: Chapter Revision Quiz",
