@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eggs Without a Nest: Fish and Reptiles · Lesson Window Quiz</title>
+<style>
+  :root {
+    --ink: #1E293B;
+    --navy: #1E2A4A;
+    --blue: #2B4C7E;
+    --orange: #E8822A;
+    --sun: #F6B93B;
+    --cream: #FAF8F2;
+    --card: #FFFFFF;
+    --line: #E2E8F0;
+    --muted: #64748B;
+    --good: #1E9E5A;
+    --good-bg: #E3F7EC;
+    --bad: #D64545;
+    --bad-bg: #FDECEC;
+    --pick: #DCE8FB;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 18px;
+    line-height: 1.4;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 16px 16px 48px; }
+  header.top {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    margin-bottom: 14px;
+  }
+  .brand { font-size: 14px; color: var(--muted); letter-spacing: .02em; }
+  .brand b { color: var(--orange); }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--card); border: 2px solid var(--line); border-radius: 999px;
+    padding: 6px 12px; font-weight: 700; font-size: 16px;
+  }
+  .iconbtn {
+    background: var(--card); border: 2px solid var(--line); border-radius: 999px;
+    width: 44px; height: 44px; font-size: 20px; cursor: pointer;
+  }
+  h1 { font-size: 28px; margin: 6px 0 2px; color: var(--navy); line-height: 1.15; }
+  .sub { color: var(--muted); margin: 0 0 14px; font-size: 16px; }
+  .hero {
+    background: linear-gradient(135deg, #FFF3DD, #FFE3C2);
+    border-radius: var(--radius); padding: 18px; display: flex; gap: 14px; align-items: center;
+    margin-bottom: 16px;
+  }
+  .hero .mascot { font-size: 54px; line-height: 1; }
+  .hero p { margin: 0; font-size: 17px; }
+  .safety {
+    background: #FFF6E8; border-left: 6px solid var(--orange); border-radius: 12px;
+    padding: 10px 14px; font-size: 15px; color: #5B3410; margin: 0 0 16px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+  .lvl {
+    background: var(--card); border: 3px solid var(--line); border-radius: var(--radius);
+    padding: 14px 12px; text-align: center; cursor: pointer; font: inherit; color: inherit;
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .lvl:hover, .lvl:focus-visible { transform: translateY(-2px); border-color: var(--sun); outline: none; }
+  .lvl .ic { font-size: 34px; display: block; }
+  .lvl .nm { font-weight: 800; color: var(--navy); display: block; margin: 4px 0 2px; }
+  .lvl .ct { font-size: 14px; color: var(--muted); }
+  .lvl .st { font-size: 20px; letter-spacing: 2px; margin-top: 6px; display: block; color: #F2A900; }
+  .lvl.done { border-color: #BFE6CF; background: #F7FFFA; }
+  .lvl .num { font-size: 13px; color: var(--muted); font-weight: 700; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 52px; padding: 12px 22px; border-radius: 999px; border: none; cursor: pointer;
+    font: inherit; font-weight: 800; font-size: 18px;
+  }
+  .btn.primary { background: var(--orange); color: #fff; box-shadow: 0 4px 0 #B85F15; }
+  .btn.primary:active { transform: translateY(3px); box-shadow: 0 1px 0 #B85F15; }
+  .btn.ghost { background: var(--card); color: var(--navy); border: 2px solid var(--line); }
+  .btn:disabled { opacity: .45; cursor: default; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 18px; }
+  .parentlink { margin-top: 22px; text-align: center; }
+  .watch { display: flex; justify-content: center; margin: 0 0 16px; }
+  .btn.red { background: #E53935; color: #fff; box-shadow: 0 4px 0 #A82623; text-decoration: none; }
+  .btn.red:active { transform: translateY(3px); box-shadow: 0 1px 0 #A82623; }
+  /* printable PDFs (30 Nov) */
+  .dl { margin: 22px 0 0; padding: 16px; background: var(--card); border: 3px solid var(--line); border-radius: var(--radius); text-align: center; }
+  .dl h3 { margin: 0 0 4px; color: var(--navy); font-size: 20px; }
+  .dl p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+  .dlrow { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .btn.dlb { background: #1F6F78; color: #fff; box-shadow: 0 4px 0 #154E55; text-decoration: none; font-size: 16px; min-height: 48px; padding: 10px 18px; }
+  .btn.dlb:active { transform: translateY(3px); box-shadow: 0 1px 0 #154E55; }
+  .dl a.all { display: inline-block; margin-top: 10px; color: var(--navy); font-weight: 700; font-size: 15px; }
+
+  /* play */
+  .bar { height: 14px; background: #EDE7DA; border-radius: 999px; overflow: hidden; margin: 6px 0 16px; }
+  .bar > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--sun), var(--orange)); transition: width .3s ease; }
+  .lvlhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .lvlhead h2 { margin: 0; font-size: 22px; color: var(--navy); }
+  .counter { font-size: 15px; color: var(--muted); font-weight: 700; }
+  .card {
+    background: var(--card); border-radius: var(--radius); padding: 20px 18px;
+    box-shadow: 0 2px 0 var(--line), 0 8px 24px rgba(30,42,74,.06);
+  }
+  .intro { color: var(--muted); font-size: 15px; margin: 0 0 10px; }
+  .q { font-size: 22px; font-weight: 800; color: var(--navy); margin: 0 0 16px; white-space: pre-line; }
+  .q .gap {
+    display: inline-block; min-width: 110px; border-bottom: 3px dashed var(--blue);
+    text-align: center; color: var(--blue); padding: 0 6px;
+  }
+  .q .gap.ok { color: var(--good); border-color: var(--good); border-bottom-style: solid; }
+  .q .gap.no { color: var(--bad); border-color: var(--bad); border-bottom-style: solid; }
+  .opts { display: grid; gap: 10px; }
+  .opts.two { grid-template-columns: 1fr 1fr; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .opt, .chip {
+    background: #F4F7FC; border: 3px solid #D5DEEC; border-radius: 14px;
+    padding: 14px 16px; text-align: left; font: inherit; font-size: 19px; color: var(--ink);
+    cursor: pointer; min-height: 56px;
+  }
+  .chip { border-radius: 999px; padding: 10px 16px; min-height: 48px; font-size: 18px; text-align: center; }
+  .opt:hover:not(:disabled), .chip:hover:not(:disabled) { border-color: var(--blue); }
+  .opt:disabled, .chip:disabled { cursor: default; }
+  .opt.ok, .chip.ok { background: var(--good-bg); border-color: var(--good); }
+  .opt.no, .chip.no { background: var(--bad-bg); border-color: var(--bad); }
+  .opt.dim, .chip.dim { opacity: .5; }
+  .tf { text-align: center; font-weight: 800; font-size: 22px; }
+  .feedback {
+    margin-top: 16px; border-radius: 14px; padding: 14px 16px; font-size: 17px; display: none;
+  }
+  .feedback.show { display: block; animation: pop .25s ease; }
+  .feedback.ok { background: var(--good-bg); color: #145C38; }
+  .feedback.no { background: var(--bad-bg); color: #8A2323; }
+  .feedback b { display: block; font-size: 20px; margin-bottom: 2px; }
+  @keyframes pop { from { transform: scale(.96); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  @keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+  .shake { animation: shake .3s ease; }
+
+  /* match */
+  .match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .match .col { display: grid; gap: 10px; align-content: start; }
+  .match .opt { font-size: 16px; padding: 12px; min-height: 64px; }
+  .match .opt.sel { background: var(--pick); border-color: var(--blue); }
+  .pair0 { background: #E3F7EC !important; border-color: #1E9E5A !important; }
+  .pair1 { background: #FFF1D6 !important; border-color: #E8A33A !important; }
+  .pair2 { background: #E6EEFF !important; border-color: #4A74D9 !important; }
+  .pair3 { background: #F7E6FF !important; border-color: #A55BD6 !important; }
+  .pair4 { background: #E0F6F8 !important; border-color: #2FA3B0 !important; }
+  .pair5 { background: #FFE6EC !important; border-color: #D9577A !important; }
+  .pair6 { background: #EEF6D9 !important; border-color: #7FA22E !important; }
+  .pair7 { background: #FDEBD9 !important; border-color: #D9792E !important; }
+
+  /* order */
+  .slots { display: grid; gap: 8px; margin-bottom: 14px; }
+  .slot {
+    display: flex; gap: 10px; align-items: center; min-height: 54px; border-radius: 14px;
+    border: 3px dashed #CBD5E1; padding: 8px 12px; font-size: 17px; background: #FBFCFE;
+  }
+  .slot .n {
+    flex: 0 0 34px; height: 34px; border-radius: 50%; background: var(--navy); color: #fff;
+    display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px;
+  }
+  .slot.filled { border-style: solid; border-color: var(--blue); background: #F4F7FC; cursor: pointer; }
+  .slot.ok { border-color: var(--good); background: var(--good-bg); }
+  .slot.no { border-color: var(--bad); background: var(--bad-bg); }
+  .pool { display: grid; gap: 8px; }
+  .pool .opt { font-size: 17px; }
+
+  /* sort */
+  .sortcard {
+    text-align: center; font-size: 22px; font-weight: 800; color: var(--navy);
+    background: #FFF8EA; border: 3px solid #F2D3A2; border-radius: 16px; padding: 18px; margin-bottom: 14px;
+  }
+  .bins { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+  .bins .opt { text-align: center; font-weight: 800; }
+
+  /* end */
+  .end { text-align: center; }
+  .bigstars { font-size: 56px; letter-spacing: 6px; margin: 6px 0; color: #F2A900; }
+  .score { font-size: 22px; font-weight: 800; color: var(--navy); }
+  .cheer { font-size: 18px; color: var(--muted); margin: 6px 0 0; }
+
+  /* parent */
+  .ptable { width: 100%; border-collapse: collapse; font-size: 16px; margin: 10px 0 16px; }
+  .ptable th, .ptable td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--line); }
+  .ptable th { color: var(--muted); font-size: 14px; }
+  .ptable td.r { text-align: right; white-space: nowrap; }
+  .ptable td.stars { color: #F2A900; }
+  details.lv { background: var(--card); border-radius: 14px; margin: 10px 0; border: 2px solid var(--line); }
+  details.lv summary { cursor: pointer; padding: 12px 14px; font-weight: 800; color: var(--navy); }
+  .ans { padding: 10px 14px; border-top: 1px solid var(--line); font-size: 15px; }
+  .ans .qq { font-weight: 700; white-space: pre-line; }
+  .ans .mk { font-weight: 800; }
+  .ans .mk.ok { color: var(--good); }
+  .ans .mk.no { color: var(--bad); }
+  .ans .why { color: var(--muted); }
+  .note { font-size: 13px; color: var(--muted); }
+  canvas#fx { position: fixed; inset: 0; pointer-events: none; z-index: 50; }
+  .hidden { display: none !important; }
+
+  @media (max-width: 480px) {
+    body { font-size: 17px; }
+    h1 { font-size: 24px; }
+    .q { font-size: 20px; }
+    .grid { grid-template-columns: 1fr 1fr; }
+    .match .opt { font-size: 15px; }
+    .opts.two { grid-template-columns: 1fr 1fr; }
+  }
+  @media print {
+    body { background: #fff; font-size: 12pt; }
+    header.top, #home, #play, #end, .noprint, canvas#fx { display: none !important; }
+    #parent { display: block !important; }
+    details.lv { break-inside: avoid; border: 1px solid #ccc; }
+    details.lv > .ans { display: block; }
+  }
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><b>Lesson Window</b> · Quiz time</div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <span class="pill" id="starTotal" title="Stars earned">⭐ 0</span>
+      <button class="iconbtn" id="soundBtn" aria-label="Sound on or off">🔊</button>
+    </div>
+  </header>
+
+  <!-- HOME -->
+  <section id="home">
+    <h1 id="hTitle"></h1>
+    <p class="sub" id="hSub"></p>
+    <div class="hero">
+      <div class="mascot" id="hMascot"></div>
+      <p>Pick a level and win up to <b>3 stars</b> in each. You can play a level again to beat your score!</p>
+    </div>
+    <div class="safety hidden" id="hSafety"></div>
+    <div class="watch hidden" id="watchFirst"><a class="btn red" id="watchFirstLink" target="_blank" rel="noopener">▶ Watch the lesson first</a></div>
+    <div class="grid" id="levels"></div>
+    <div class="dl hidden" id="dlBox">
+      <h3>📄 Print and practise</h3>
+      <p>Free worksheet, revision notes and paper quiz. Open, then download or print.</p>
+      <div class="dlrow" id="dlRow"></div>
+      <a class="all hidden" id="dlAll" target="_blank" rel="noopener">See all files in one folder →</a>
+    </div>
+    <div class="parentlink">
+      <button class="btn ghost" id="toParent">👨‍👩‍👧 Parent corner: see answers</button>
+      <a class="btn ghost hidden" id="moreLink" style="text-decoration:none;margin-left:6px">📚 More quizzes</a>
+    </div>
+    <p class="note" style="text-align:center;margin-top:18px">© 2026 Lesson Window. All rights reserved.</p>
+  </section>
+
+  <!-- PLAY -->
+  <section id="play" class="hidden">
+    <div class="lvlhead">
+      <button class="iconbtn" id="quit" aria-label="Back to levels">←</button>
+      <h2 id="pTitle"></h2>
+      <span class="counter" id="pCount"></span>
+    </div>
+    <div class="bar"><i id="pBar"></i></div>
+    <div class="card" id="stage"></div>
+  </section>
+
+  <!-- END -->
+  <section id="end" class="hidden">
+    <div class="card end">
+      <div style="font-size:48px" id="eIcon"></div>
+      <div class="bigstars" id="eStars"></div>
+      <div class="score" id="eScore"></div>
+      <p class="cheer" id="eCheer"></p>
+      <div class="row">
+        <button class="btn ghost" id="again">↻ Play again</button>
+        <button class="btn primary" id="nextLvl">Next level →</button>
+      </div>
+      <div class="row hidden" id="watchAgain"><a class="btn red" id="watchAgainLink" target="_blank" rel="noopener">▶ Watch the video again</a></div>
+      <div class="row hidden" id="dlEnd"><a class="btn dlb" id="dlEndLink" target="_blank" rel="noopener">📄 Worksheet and revision notes</a></div>
+      <div class="row"><button class="btn ghost" id="toMap">🗺️ All levels</button></div>
+    </div>
+  </section>
+
+  <!-- PARENT -->
+  <section id="parent" class="hidden">
+    <div class="lvlhead noprint">
+      <button class="iconbtn" id="pBack" aria-label="Back">←</button>
+      <h2>Parent corner</h2>
+      <span></span>
+    </div>
+    <h1 id="rTitle" style="margin-top:12px"></h1>
+    <p class="sub">Your child's latest try at each level. Tap a level to see every question, the answer given, the right answer and why.</p>
+    <div class="card">
+      <table class="ptable">
+        <thead><tr><th>Level</th><th class="r">Score</th><th class="r">Stars</th><th class="r">Played</th></tr></thead>
+        <tbody id="rRows"></tbody>
+      </table>
+      <div class="score" id="rTotal"></div>
+    </div>
+    <div id="rDetail"></div>
+    <div class="row noprint">
+      <button class="btn primary" id="printBtn">🖨️ Print or save as PDF</button>
+      <button class="btn ghost" id="resetBtn">Clear all scores</button>
+    </div>
+    <p class="note" id="rNote"></p>
+    <p class="note">Scores are saved only in this browser on this device. Nothing is sent anywhere.</p>
+    <p class="note">© 2026 Lesson Window. All rights reserved. Please share the link, not copies of this page.</p>
+  </section>
+</div>
+
+<script>
+const QUIZ = {"id": "reproduction-eggs-without-a-nest-fish-and-reptiles", "title": "Eggs Without a Nest: Fish and Reptiles", "subtitle": "Reproduction in Animals · Science", "mascot": "🐊", "safety": "Never disturb turtle nests on beaches or river banks, and always watch wild reptiles from a safe distance.", "sources": "Questions from the printable quiz and worksheet. Facts: lesson card F1–F8; textbook pp. 41, 44–45.", "levels": [{"title": "Quick check", "icon": "⚡", "type": "mcq", "intro": "Tap the right answer.", "items": [{"q": "Most fish lay their eggs:", "options": ["In tree nests", "In water", "In deep beach sand"], "answer": 1, "why": "Most fish lay their eggs in water."}, {"q": "Roughly how many eggs do most fish release into the water at one time?", "options": ["One or two", "Ten", "Thousands"], "answer": 2, "why": "Most fish release thousands of eggs at once so some survive predators."}, {"q": "What happens to many fish eggs out in the water?", "options": ["Bigger fish eat them", "Birds carry them to nests", "They turn into tadpoles"], "answer": 0, "why": "Bigger fish eat many of the eggs in the water."}, {"q": "Which small sea fish carries its eggs in a special pouch?", "options": ["Goldfish", "Seahorse", "Crocodile"], "answer": 1, "why": "The seahorse is a small sea fish that carries its eggs in a brood pouch."}, {"q": "In a seahorse family, which parent carries the eggs inside a brood pouch?", "options": ["The mother seahorse", "The father seahorse", "Neither parent"], "answer": 1, "why": "The father (male) seahorse carries the eggs in his brood pouch."}, {"q": "Where do turtles and crocodiles dig pits for their eggs?", "options": ["On land (such as near river banks or sandy beaches)", "High up in tree branches", "Inside underwater caves"], "answer": 0, "why": "Reptiles lay eggs on land; turtles and crocodiles dig pits near river banks or on sandy beaches."}, {"q": "After a turtle covers her egg hole with soil or sand, what does she do?", "options": ["Sits on top for two months", "Leaves, and the babies dig out on their own", "Carries the eggs in a pouch"], "answer": 1, "why": "A turtle covers her hole and leaves, and the young dig out on their own."}, {"q": "How long does it usually take for crocodile eggs to hatch?", "options": ["2–3 days", "2–3 weeks", "2–3 months"], "answer": 2, "why": "Crocodile young hatch after 2–3 months."}, {"q": "After baby crocodiles hatch, how does their mother move them down to the water?", "options": ["She carries them gently in her mouth", "She pushes them with her tail", "She puts them in a brood pouch"], "answer": 0, "why": "She takes the hatchlings in her mouth and brings them down to the water."}, {"q": "Bonus: How does a mother crocodile use her strong jaws when unhatched babies call out from inside the shell?", "options": ["She leaves the nest and never touches the eggs", "She gently takes the eggs into her jaws and cracks the shells open", "She buries the eggs deeper in the sand"], "answer": 1, "why": "Bonus: Responding to calls from inside the shell, she takes the eggs into her jaws and cracks the shells open so they can hatch."}]}, {"title": "True or false", "icon": "✅", "type": "tf", "intro": "Is it true or false?", "items": [{"q": "All fish stay and guard their eggs until the young fish hatch.", "answer": false, "why": "Most parent fish swim away after laying eggs and do not care for them."}, {"q": "Young seahorses come out of the father's pouch as tiny, already fully formed baby seahorses.", "answer": true, "why": "Fully formed baby seahorses are pushed out of the father's brood pouch."}, {"q": "Sea turtles lay their eggs underwater so the hatchlings do not have to cross the beach.", "answer": false, "why": "Adult female sea turtles come ashore onto sandy beaches to lay eggs in deep sandy nests."}, {"q": "Baby turtles dig out of their covered nest on their own without their mother.", "answer": true, "why": "Turtles cover the hole and leave, and the young dig out on their own."}, {"q": "A mother crocodile stays to watch over her nest and guards her babies in the water.", "answer": true, "why": "Mother crocodiles watch over the nest, carry hatchlings to water, and guard them for some time."}, {"q": "Turtles and crocodiles are the only reptiles; lizards and snakes do not lay eggs.", "answer": false, "why": "Lizards and snakes are also reptiles that lay eggs on land."}]}, {"title": "Fill the blanks", "icon": "✏️", "type": "fill", "intro": "Pick the right science word.", "bank": ["thousands", "bigger fish", "brood pouch", "two to four weeks", "shallow pits", "sandy beaches", "chirp", "mouth"], "items": [{"q": "Most fish release ___ of eggs into the water at one time.", "answer": "thousands", "why": "Huge numbers ensure some eggs survive predators."}, {"q": "Out in the water, ___ eat many of the fish eggs before they hatch.", "answer": "bigger fish", "why": "Bigger fish eat many of the unattended eggs."}, {"q": "A male seahorse carries eggs inside his special ___.", "answer": "brood pouch", "why": "The mother places eggs into the father's brood pouch."}, {"q": "Bonus: Inside a father seahorse's pouch, eggs usually grow for ___.", "answer": "two to four weeks", "why": "Bonus: Gestation lasts 2–4 weeks before babies emerge."}, {"q": "Freshwater turtles near river banks dig ___ to lay their eggs.", "answer": "shallow pits", "why": "Turtles dig shallow pits near river banks."}, {"q": "Adult female sea turtles come ashore onto ___ to lay eggs in deep sandy nests.", "answer": "sandy beaches", "why": "Sea turtles nest on sandy ocean beaches."}, {"q": "After two to three months, baby crocodiles hatch and begin to ___ to call their mother.", "answer": "chirp", "why": "Hatchlings chirp to attract the mother crocodile."}, {"q": "A mother crocodile carries her hatchlings gently in her ___ down to the water.", "answer": "mouth", "why": "She brings them down to the water in her mouth and guards them."}]}, {"title": "Match the pairs", "icon": "🔗", "type": "match", "intro": "Tap an animal or nest, then tap what matches it.", "items": [{"left": "Most fish", "right": "Lay thousands of eggs in water and swim away"}, {"left": "Father seahorse", "right": "Carries eggs inside his brood pouch"}, {"left": "Freshwater turtle", "right": "Digs shallow pits near river banks and leaves"}, {"left": "Sea turtle hatchlings", "right": "Emerge from deep sandy nests and hurry to the ocean"}, {"left": "Mother crocodile", "right": "Watches nest and carries hatchlings in her mouth"}, {"left": "Whale and bat", "right": "Mammals (not fish or birds)"}]}], "more": "https://lessonwindow.com/primary-science/", "downloads": {"folder": "https://drive.google.com/drive/folders/1QlfYAFMthoJxph1PJ7DV4WC4wsnN-EF8?usp=sharing", "files": [{"label": "📝 Worksheet", "url": "https://drive.google.com/file/d/1qjY3X16MBEqAHoxjloc8zj3BMiMsTMsz/view?usp=sharing"}, {"label": "📖 Revision notes", "url": "https://drive.google.com/file/d/1a2guDjMPVrVBvCt7vKMyOSkQWd-JWusL/view?usp=sharing"}, {"label": "✅ Quiz on paper", "url": "https://drive.google.com/file/d/1HBghDGT3yJOOQZydKZSa5bY06qGlKrIW/view?usp=sharing"}]}};
+
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const shuffle = (a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  const KEY = "lw-quiz-" + QUIZ.id;
+
+  // ---------- storage (safe) ----------
+  let store = { results: {}, sound: true };
+  try { const raw = localStorage.getItem(KEY); if (raw) store = Object.assign(store, JSON.parse(raw)); } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
+
+  // ---------- sound ----------
+  let actx = null;
+  function tone(freqs, dur) {
+    if (!store.sound) return;
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      let t = actx.currentTime;
+      freqs.forEach((f) => {
+        const o = actx.createOscillator(), g = actx.createGain();
+        o.type = "sine"; o.frequency.value = f;
+        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.18, t + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+        o.connect(g); g.connect(actx.destination); o.start(t); o.stop(t + dur + 0.02);
+        t += dur * 0.8;
+      });
+    } catch (e) {}
+  }
+  const sGood = () => tone([660, 880], 0.14);
+  const sBad = () => tone([300, 220], 0.16);
+  const sWin = () => tone([523, 659, 784, 1046], 0.16);
+  function paintSound() { $("soundBtn").textContent = store.sound ? "🔊" : "🔇"; }
+  $("soundBtn").onclick = () => { store.sound = !store.sound; save(); paintSound(); };
+
+  // ---------- confetti ----------
+  function confetti() {
+    const c = $("fx"), x = c.getContext("2d");
+    c.width = innerWidth; c.height = innerHeight;
+    const cols = ["#E8822A", "#F6B93B", "#1E9E5A", "#4A74D9", "#D9577A", "#2FA3B0"];
+    const ps = Array.from({ length: 140 }, () => ({
+      x: Math.random() * c.width, y: -20 - Math.random() * c.height * 0.4,
+      vx: (Math.random() - 0.5) * 4, vy: 2 + Math.random() * 4, r: 4 + Math.random() * 5,
+      a: Math.random() * 6, va: (Math.random() - 0.5) * 0.3, col: cols[Math.floor(Math.random() * cols.length)]
+    }));
+    const t0 = performance.now();
+    (function step(t) {
+      x.clearRect(0, 0, c.width, c.height);
+      ps.forEach((p) => {
+        p.x += p.vx; p.y += p.vy; p.vy += 0.05; p.a += p.va;
+        x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.fillStyle = p.col; x.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); x.restore();
+      });
+      if (t - t0 < 2600) requestAnimationFrame(step); else x.clearRect(0, 0, c.width, c.height);
+    })(t0);
+  }
+
+  // ---------- helpers ----------
+  const levels = QUIZ.levels;
+  const itemCount = (lv) => lv.items.length;
+  const starsFor = (score, total) => { const p = total ? score / total : 0; return p >= 0.9 ? 3 : p >= 0.7 ? 2 : p >= 0.4 ? 1 : 0; };
+  const starStr = (n) => "★".repeat(n) + "☆".repeat(3 - n);
+  function show(id) { ["home", "play", "end", "parent"].forEach((s) => $(s).classList.toggle("hidden", s !== id)); scrollTo(0, 0); }
+  function totalStars() { let s = 0; levels.forEach((lv, i) => { const r = store.results[i]; if (r) s += starsFor(r.score, r.total); }); return s; }
+
+  // ---------- home ----------
+  function renderHome() {
+    $("hTitle").textContent = QUIZ.title;
+    $("hSub").textContent = QUIZ.subtitle || "";
+    $("hMascot").textContent = QUIZ.mascot || "🌟";
+    if (QUIZ.safety) { $("hSafety").textContent = "⚠️ " + QUIZ.safety; $("hSafety").classList.remove("hidden"); }
+    if (QUIZ.video) { $("watchFirstLink").href = QUIZ.video; $("watchFirst").classList.remove("hidden"); }
+    if (QUIZ.downloads && QUIZ.downloads.files && QUIZ.downloads.files.length) {
+      const row = $("dlRow"); row.innerHTML = "";
+      QUIZ.downloads.files.forEach((f) => {
+        const a = el("a", "btn dlb", f.label); a.href = f.url; a.target = "_blank"; a.rel = "noopener"; row.appendChild(a);
+      });
+      if (QUIZ.downloads.folder) { $("dlAll").href = QUIZ.downloads.folder; $("dlAll").classList.remove("hidden"); }
+      $("dlBox").classList.remove("hidden");
+      $("dlEndLink").href = QUIZ.downloads.folder || QUIZ.downloads.files[0].url; $("dlEnd").classList.remove("hidden");
+    }
+    if (QUIZ.more) { $("moreLink").href = QUIZ.more; $("moreLink").classList.remove("hidden"); }
+    $("starTotal").textContent = "⭐ " + totalStars() + " / " + levels.length * 3;
+    const g = $("levels"); g.innerHTML = "";
+    levels.forEach((lv, i) => {
+      const r = store.results[i];
+      const b = el("button", "lvl" + (r ? " done" : ""));
+      b.appendChild(el("span", "num", lv.bonus ? "BONUS" : "Level " + (i + 1)));
+      b.appendChild(el("span", "ic", lv.icon || "🎯"));
+      b.appendChild(el("span", "nm", lv.title));
+      b.appendChild(el("span", "ct", itemCount(lv) + (itemCount(lv) === 1 ? " question" : " questions")));
+      b.appendChild(el("span", "st", r ? starStr(starsFor(r.score, r.total)) : "☆☆☆"));
+      b.onclick = () => startLevel(i);
+      g.appendChild(b);
+    });
+    show("home");
+  }
+
+  // ---------- play ----------
+  let cur = null; // { li, idx, answers: [] }
+  function startLevel(li) {
+    const lv = levels[li];
+    cur = { li, idx: 0, answers: [] };
+    $("pTitle").textContent = (lv.icon || "") + " " + lv.title;
+    const bar = $("pBar"); bar.style.transition = "none"; bar.style.width = "0"; void bar.offsetWidth; bar.style.transition = "";
+    show("play");
+    if (lv.type === "match") return renderMatch(lv);
+    if (lv.type === "order") return renderOrder(lv);
+    cur.items = lv.items.slice();
+    renderItem();
+  }
+  function progress(done, total) {
+    $("pBar").style.width = Math.round((done / total) * 100) + "%";
+    $("pCount").textContent = Math.min(done + 1, total) + " / " + total;
+  }
+  function nextButton(label, fn) {
+    const b = el("button", "btn primary", label);
+    b.onclick = fn;
+    const r = el("div", "row"); r.appendChild(b);
+    return r;
+  }
+  function feedbackBox(ok, rightText, why) {
+    const f = el("div", "feedback show " + (ok ? "ok" : "no"));
+    f.appendChild(el("b", null, ok ? pick(["Yes! Well done! 🎉", "Super! ⭐", "Brilliant! 🌟", "You got it! 👏"]) : "Not quite!"));
+    if (!ok && rightText) f.appendChild(el("div", null, "The answer is: " + rightText));
+    if (why) f.appendChild(el("div", null, why));
+    return f;
+  }
+  const pick = (a) => a[Math.floor(Math.random() * a.length)];
+
+  function renderItem() {
+    const lv = levels[cur.li], items = cur.items, it = items[cur.idx];
+    progress(cur.idx, items.length);
+    const st = $("stage"); st.innerHTML = "";
+    if (cur.idx === 0 && lv.intro) st.appendChild(el("p", "intro", lv.intro));
+    const finishItem = (given, ok, right, why, buttonsWrap) => {
+      cur.answers.push({ q: it.q, given, right, ok, why: why || "" });
+      ok ? sGood() : sBad();
+      st.appendChild(feedbackBox(ok, ok ? "" : right, why));
+      const last = cur.idx === items.length - 1;
+      st.appendChild(nextButton(last ? "See my stars ⭐" : "Next →", () => { cur.idx++; last ? endLevel() : renderItem(); }));
+      if (!ok && buttonsWrap) buttonsWrap.classList.add("shake");
+    };
+
+    if (lv.type === "mcq" || lv.type === "tf") {
+      st.appendChild(el("p", "q", it.q));
+      // MCQ options are shuffled each time so the right answer isn't always in the same place.
+      let opts, rightIdx;
+      if (lv.type === "tf") { opts = ["True", "False"]; rightIdx = it.answer ? 0 : 1; }
+      else {
+        const order = it.keepOrder ? it.options.map((_, k) => k) : shuffle(it.options.map((_, k) => k));
+        opts = order.map((k) => it.options[k]);
+        rightIdx = order.indexOf(it.answer);
+      }
+      const wrap = el("div", "opts" + (lv.type === "tf" ? " two" : ""));
+      const btns = opts.map((o, oi) => {
+        const b = el("button", "opt" + (lv.type === "tf" ? " tf" : ""), lv.type === "tf" ? (oi === 0 ? "👍 True" : "👎 False") : o);
+        b.onclick = () => {
+          btns.forEach((x, xi) => { x.disabled = true; if (xi === rightIdx) x.classList.add("ok"); else if (xi === oi) x.classList.add("no"); else x.classList.add("dim"); });
+          finishItem(opts[oi], oi === rightIdx, opts[rightIdx], it.why, wrap);
+        };
+        wrap.appendChild(b); return b;
+      });
+      st.appendChild(wrap);
+    } else if (lv.type === "fill") {
+      const q = el("p", "q");
+      const parts = it.q.split("___");
+      q.appendChild(document.createTextNode(parts[0]));
+      const gap = el("span", "gap", "?"); q.appendChild(gap);
+      q.appendChild(document.createTextNode(parts.slice(1).join("___")));
+      st.appendChild(q);
+      const wrap = el("div", "chips");
+      const btns = lv.bank.map((w) => {
+        const b = el("button", "chip", w);
+        b.onclick = () => {
+          const ok = w === it.answer;
+          gap.textContent = ok ? w : it.answer; gap.classList.add(ok ? "ok" : "no");
+          btns.forEach((x) => { x.disabled = true; if (x.textContent === it.answer) x.classList.add("ok"); else if (x === b) x.classList.add("no"); else x.classList.add("dim"); });
+          finishItem(w, ok, it.answer, it.why, wrap);
+        };
+        wrap.appendChild(b); return b;
+      });
+      st.appendChild(wrap);
+    } else if (lv.type === "sort") {
+      st.appendChild(el("div", "sortcard", it.q));
+      const wrap = el("div", "bins");
+      wrap.style.gridTemplateColumns = "repeat(" + Math.min(lv.groups.length, 3) + ", 1fr)";
+      const btns = lv.groups.map((g) => {
+        const b = el("button", "opt", g);
+        b.onclick = () => {
+          const ok = g === it.answer;
+          btns.forEach((x) => { x.disabled = true; if (x.textContent === it.answer) x.classList.add("ok"); else if (x === b) x.classList.add("no"); else x.classList.add("dim"); });
+          finishItem(g, ok, it.answer, it.why, wrap);
+        };
+        wrap.appendChild(b); return b;
+      });
+      st.appendChild(wrap);
+    }
+  }
+
+  function renderMatch(lv) {
+    const st = $("stage"); st.innerHTML = "";
+    const n = lv.items.length;
+    progress(0, n); $("pCount").textContent = "0 / " + n + " matched";
+    if (lv.intro) st.appendChild(el("p", "intro", lv.intro));
+    const box = el("div", "match");
+    const L = el("div", "col"), R = el("div", "col");
+    const missed = new Array(n).fill(false), firstWrong = new Array(n).fill(null);
+    let sel = null, matched = 0;
+    const lbtn = lv.items.map((it, i) => { const b = el("button", "opt", it.left); b.dataset.i = i; return b; });
+    const rorder = shuffle(lv.items.map((_, i) => i));
+    const rbtn = [];
+    rorder.forEach((i) => { const b = el("button", "opt", lv.items[i].right); b.dataset.i = i; rbtn[i] = b; R.appendChild(b); });
+    lbtn.forEach((b) => L.appendChild(b));
+    lbtn.forEach((b, i) => b.onclick = () => { lbtn.forEach((x) => x.classList.remove("sel")); sel = i; b.classList.add("sel"); });
+    rbtn.forEach((b, j) => b.onclick = () => {
+      if (sel === null) { b.classList.add("shake"); setTimeout(() => b.classList.remove("shake"), 320); return; }
+      if (j === sel) {
+        const cls = "pair" + (matched % 8);
+        lbtn[sel].classList.remove("sel"); lbtn[sel].classList.add(cls); b.classList.add(cls);
+        lbtn[sel].disabled = true; b.disabled = true; matched++; sGood();
+        $("pBar").style.width = Math.round((matched / n) * 100) + "%"; $("pCount").textContent = matched + " / " + n + " matched";
+        sel = null;
+        if (matched === n) {
+          lv.items.forEach((it, i) => cur.answers.push({ q: it.left, given: missed[i] ? firstWrong[i] + " (then fixed)" : it.right, right: it.right, ok: !missed[i], why: "" }));
+          const wrong = missed.filter(Boolean).length;
+          const f = el("div", "feedback show " + (wrong ? "no" : "ok"));
+          f.appendChild(el("b", null, wrong ? "All matched! " + (n - wrong) + " right first time." : "Perfect matching! 🎉"));
+          st.appendChild(f);
+          st.appendChild(nextButton("See my stars ⭐", endLevel));
+        }
+      } else {
+        if (!missed[sel]) { missed[sel] = true; firstWrong[sel] = lv.items[j].right; }
+        sBad(); b.classList.add("no", "shake");
+        setTimeout(() => b.classList.remove("no", "shake"), 450);
+      }
+    });
+    box.appendChild(L); box.appendChild(R); st.appendChild(box);
+  }
+
+  function renderOrder(lv) {
+    const st = $("stage"); st.innerHTML = "";
+    const n = lv.items.length;
+    progress(0, n); $("pCount").textContent = "0 / " + n;
+    if (lv.intro) st.appendChild(el("p", "intro", lv.intro + " Tap a placed step to take it back."));
+    const placed = [];
+    const slots = el("div", "slots"), pool = el("div", "pool");
+    const check = el("button", "btn primary", "Check my order ✔"); check.disabled = true;
+    const poolOrder = shuffle(lv.items.map((_, i) => i));
+    function paint() {
+      slots.innerHTML = ""; pool.innerHTML = "";
+      for (let s = 0; s < n; s++) {
+        const d = el("div", "slot" + (placed[s] != null ? " filled" : ""));
+        d.appendChild(el("span", "n", String(s + 1)));
+        d.appendChild(el("span", null, placed[s] != null ? lv.items[placed[s]] : "…"));
+        if (placed[s] != null) d.onclick = () => { placed.splice(s, 1); paint(); };
+        slots.appendChild(d);
+      }
+      poolOrder.filter((i) => !placed.includes(i)).forEach((i) => {
+        const b = el("button", "opt", lv.items[i]);
+        b.onclick = () => { placed.push(i); paint(); };
+        pool.appendChild(b);
+      });
+      check.disabled = placed.length !== n;
+      $("pCount").textContent = placed.length + " / " + n;
+      $("pBar").style.width = Math.round((placed.length / n) * 100) + "%";
+    }
+    check.onclick = () => {
+      let right = 0;
+      [...slots.children].forEach((d, s) => { const ok = placed[s] === s; if (ok) right++; d.classList.add(ok ? "ok" : "no"); d.onclick = null; });
+      placed.forEach((i, s) => cur.answers.push({ q: "Step " + (s + 1), given: lv.items[i], right: lv.items[s], ok: i === s, why: "" }));
+      check.remove(); pool.remove();
+      const f = el("div", "feedback show " + (right === n ? "ok" : "no"));
+      f.appendChild(el("b", null, right === n ? "Perfect order! 🎉" : right + " of " + n + " in the right place."));
+      if (right !== n) { f.appendChild(el("div", null, "The right order is:")); const ol = el("ol"); lv.items.forEach((t) => ol.appendChild(el("li", null, t))); f.appendChild(ol); }
+      if (lv.why) f.appendChild(el("div", null, lv.why));
+      right === n ? sGood() : sBad();
+      st.appendChild(f);
+      st.appendChild(nextButton("See my stars ⭐", endLevel));
+    };
+    st.appendChild(slots); st.appendChild(pool);
+    const r = el("div", "row"); r.appendChild(check); st.appendChild(r);
+    paint();
+  }
+
+  function endLevel() {
+    const lv = levels[cur.li];
+    const score = cur.answers.filter((a) => a.ok).length, total = cur.answers.length;
+    const stars = starsFor(score, total);
+    store.results[cur.li] = { score, total, answers: cur.answers, at: new Date().toISOString() };
+    save();
+    $("eIcon").textContent = lv.icon || "🎯";
+    $("eStars").textContent = starStr(stars);
+    $("eScore").textContent = "You scored " + score + " out of " + total;
+    $("eCheer").textContent = stars === 3 ? "Star scientist! Amazing work!" : stars === 2 ? "Great going! Nearly perfect." : stars === 1 ? "Good try! Play again to win more stars." : "Watch the video again, then try once more. You can do it!";
+    if (QUIZ.video) { $("watchAgainLink").href = QUIZ.video; $("watchAgain").classList.toggle("hidden", stars >= 2); }
+    const nxt = cur.li + 1 < levels.length;
+    $("nextLvl").classList.toggle("hidden", !nxt);
+    $("nextLvl").onclick = () => startLevel(cur.li + 1);
+    $("again").onclick = () => startLevel(cur.li);
+    $("starTotal").textContent = "⭐ " + totalStars() + " / " + levels.length * 3;
+    show("end");
+    if (stars >= 2) { sWin(); confetti(); }
+  }
+
+  // ---------- parent ----------
+  function renderParent() {
+    $("rTitle").textContent = QUIZ.title;
+    const rows = $("rRows"); rows.innerHTML = "";
+    const det = $("rDetail"); det.innerHTML = "";
+    let s = 0, t = 0, played = 0;
+    levels.forEach((lv, i) => {
+      const r = store.results[i];
+      const tr = el("tr");
+      tr.appendChild(el("td", null, (lv.bonus ? "Bonus: " : (i + 1) + ". ") + lv.title));
+      tr.appendChild(el("td", "r", r ? r.score + " / " + r.total : "not played"));
+      tr.appendChild(el("td", "r stars", r ? starStr(starsFor(r.score, r.total)) : "-"));
+      tr.appendChild(el("td", "r", r ? new Date(r.at).toLocaleDateString(undefined, { day: "numeric", month: "short" }) : "-"));
+      rows.appendChild(tr);
+      if (!r) return;
+      played++; s += r.score; t += r.total;
+      const d = el("details", "lv");
+      d.appendChild(el("summary", null, (lv.icon || "") + " " + lv.title + ": " + r.score + " / " + r.total));
+      r.answers.forEach((a) => {
+        const box = el("div", "ans");
+        box.appendChild(el("div", "qq", a.q));
+        const line = el("div");
+        line.appendChild(el("span", "mk " + (a.ok ? "ok" : "no"), a.ok ? "✓ " : "✗ "));
+        line.appendChild(document.createTextNode("Answered: " + a.given + (a.ok ? "" : "  ·  Right answer: " + a.right)));
+        box.appendChild(line);
+        if (a.why) box.appendChild(el("div", "why", a.why));
+        d.appendChild(box);
+      });
+      det.appendChild(d);
+    });
+    $("rTotal").textContent = played ? "Total: " + s + " / " + t + " correct across " + played + " of " + levels.length + " levels" : "No levels played yet on this device.";
+    $("rNote").textContent = QUIZ.sources || "";
+    show("parent");
+  }
+  $("toParent").onclick = renderParent;
+  $("pBack").onclick = renderHome;
+  $("printBtn").onclick = () => { document.querySelectorAll("details.lv").forEach((d) => d.open = true); window.print(); };
+  $("resetBtn").onclick = () => { if (confirm("Clear all scores on this device?")) { store.results = {}; save(); renderParent(); } };
+  $("quit").onclick = () => { if (confirm("Leave this level? Your progress in it will not be saved.")) renderHome(); };
+  $("toMap").onclick = renderHome;
+
+  paintSound();
+  renderHome();
+})();
+</script>
+</body>
+</html>
