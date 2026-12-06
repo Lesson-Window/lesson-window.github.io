@@ -23,7 +23,7 @@
   "levels": 10,
   "items": 78,
   "order": "subjects/science-evs/10-our-sky/01-sky-morning-to-night/videos/01-the-sky-from-morning-to-night",
-  "thumb": "/assets/thumbs/the-sky-from-morning-to-night.jpg"
+  "thumb": "/assets/thumbs/the-sky-from-morning-to-night.jpg?v=1796040674"
  },
  {
   "slug": "why-your-shadow-changes",
@@ -36,7 +36,7 @@
   "levels": 10,
   "items": 72,
   "order": "subjects/science-evs/10-our-sky/02-sun-journey-and-shadows/videos/01-why-your-shadow-changes",
-  "thumb": "/assets/thumbs/why-your-shadow-changes.jpg"
+  "thumb": "/assets/thumbs/why-your-shadow-changes.jpg?v=1796040674"
  },
  {
   "slug": "a-clock-made-of-shadows",
@@ -49,7 +49,7 @@
   "levels": 11,
   "items": 71,
   "order": "subjects/science-evs/10-our-sky/03-sundials-and-shadow-play/videos/01-a-clock-made-of-shadows",
-  "thumb": "/assets/thumbs/a-clock-made-of-shadows.jpg"
+  "thumb": "/assets/thumbs/a-clock-made-of-shadows.jpg?v=1796040674"
  },
  {
   "slug": "the-moons-changing-face",
@@ -62,7 +62,7 @@
   "levels": 10,
   "items": 72,
   "order": "subjects/science-evs/10-our-sky/04-moon-changing-face/videos/01-the-moons-changing-face",
-  "thumb": "/assets/thumbs/the-moons-changing-face.jpg"
+  "thumb": "/assets/thumbs/the-moons-changing-face.jpg?v=1796040674"
  },
  {
   "slug": "stars-and-indias-trip-to-the-moon",
@@ -75,7 +75,7 @@
   "levels": 11,
   "items": 81,
   "order": "subjects/science-evs/10-our-sky/05-stars-and-chandrayaan/videos/01-stars-and-indias-trip-to-the-moon",
-  "thumb": "/assets/thumbs/stars-and-indias-trip-to-the-moon.jpg"
+  "thumb": "/assets/thumbs/stars-and-indias-trip-to-the-moon.jpg?v=1796040674"
  },
  {
   "slug": "our-sky-chapter-revision",
@@ -101,7 +101,7 @@
   "levels": 11,
   "items": 87,
   "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/01-desert-and-ice/videos/01-built-for-the-extremes",
-  "thumb": "/assets/thumbs/built-for-the-extremes.jpg"
+  "thumb": "/assets/thumbs/built-for-the-extremes.jpg?v=1796040674"
  },
  {
   "slug": "swim-climb-fly",
@@ -114,7 +114,7 @@
   "levels": 10,
   "items": 81,
   "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/02-water-trees-air/videos/01-swim-climb-fly",
-  "thumb": "/assets/thumbs/swim-climb-fly.jpg"
+  "thumb": "/assets/thumbs/swim-climb-fly.jpg?v=1796040674"
  },
  {
   "slug": "teeth-beaks-and-claws",
@@ -127,7 +127,7 @@
   "levels": 9,
   "items": 89,
   "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/03-food/videos/01-teeth-beaks-and-claws",
-  "thumb": "/assets/thumbs/teeth-beaks-and-claws.jpg"
+  "thumb": "/assets/thumbs/teeth-beaks-and-claws.jpg?v=1796040674"
  },
  {
   "slug": "hide-spike-or-squirt",
@@ -140,7 +140,7 @@
   "levels": 12,
   "items": 96,
   "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/04-protection/videos/01-hide-spike-or-squirt",
-  "thumb": "/assets/thumbs/hide-spike-or-squirt.jpg"
+  "thumb": "/assets/thumbs/hide-spike-or-squirt.jpg?v=1796040674"
  },
  {
   "slug": "travel-sleep-stick-together",
@@ -153,7 +153,7 @@
   "levels": 12,
   "items": 89,
   "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/05-behaviour/videos/01-travel-sleep-stick-together",
-  "thumb": "/assets/thumbs/travel-sleep-stick-together.jpg"
+  "thumb": "/assets/thumbs/travel-sleep-stick-together.jpg?v=1796040674"
  },
  {
   "slug": "animals-in-danger-and-how-we-help",
@@ -166,7 +166,7 @@
   "levels": 8,
   "items": 60,
   "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/06-animals-in-danger/videos/01-animals-in-danger-and-how-we-help",
-  "thumb": "/assets/thumbs/animals-in-danger-and-how-we-help.jpg"
+  "thumb": "/assets/thumbs/animals-in-danger-and-how-we-help.jpg?v=1796333002"
  },
  {
   "slug": "adaptations-chapter-revision",
@@ -192,7 +192,7 @@
   "levels": 6,
   "items": 43,
   "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/01-birds-and-eggs/videos/01-inside-an-egg-how-birds-start-life",
-  "thumb": "/assets/thumbs/inside-an-egg-how-birds-start-life.jpg"
+  "thumb": "/assets/thumbs/inside-an-egg-how-birds-start-life.jpg?v=1796464708"
  },
  {
   "slug": "total-transformation-metamorphosis-in-frogs-and-insects",
@@ -205,33 +205,33 @@
   "levels": 4,
   "items": 28,
   "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/02-metamorphosis-frogs-and-insects/videos/01-total-transformation-metamorphosis-in-frogs-and-insects",
-  "thumb": "/assets/thumbs/total-transformation-metamorphosis-in-frogs-and-insects.jpg"
+  "thumb": "/assets/thumbs/total-transformation-metamorphosis-in-frogs-and-insects.jpg?v=1796464708"
  },
  {
   "slug": "eggs-without-a-nest-fish-and-reptiles",
   "review": false,
   "title": "Eggs Without a Nest: Fish and Reptiles",
-  "video": "",
+  "video": "https://www.youtube.com/watch?v=3cI_zSK0k2k",
   "pdf": "https://drive.google.com/drive/folders/1QlfYAFMthoJxph1PJ7DV4WC4wsnN-EF8?usp=sharing",
   "mascot": "🐊",
   "chapter": "Reproduction in Animals",
   "levels": 4,
   "items": 30,
   "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/03-fish-and-reptiles/videos/01-eggs-without-a-nest-fish-and-reptiles",
-  "thumb": "/assets/thumbs/eggs-without-a-nest-fish-and-reptiles.jpg"
+  "thumb": "/assets/thumbs/eggs-without-a-nest-fish-and-reptiles.jpg?v=1796560552"
  },
  {
   "slug": "born-alive-mammals-and-marsupials",
   "review": false,
   "title": "Born Alive: Mammals and Marsupials",
-  "video": "",
+  "video": "https://www.youtube.com/watch?v=AKKMsYpUgTk",
   "pdf": "https://drive.google.com/drive/folders/1pCT6-4QqVQVLwde0P27HRvw2xDb522gd?usp=sharing",
   "mascot": "🦘",
   "chapter": "Reproduction in Animals",
   "levels": 5,
   "items": 46,
   "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/04-mammals-and-marsupials/videos/01-born-alive-mammals-and-marsupials",
-  "thumb": "/assets/thumbs/born-alive-mammals-and-marsupials.jpg"
+  "thumb": "/assets/thumbs/born-alive-mammals-and-marsupials.jpg?v=1796500338"
  },
  {
   "slug": "reproduction-chapter-revision",
