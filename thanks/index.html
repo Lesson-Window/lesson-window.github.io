@@ -100,22 +100,24 @@
   /* /lw:chapter */
 </style>
 <style>/* lw:notify */
-.lw-notify{margin:22px 0 0;padding:16px;border-radius:18px;background:#EEF4FB;border:2px solid #D5DEEC;text-align:left;color:var(--ink,#1E293B)}
+.lw-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:2px solid var(--line,#E2E8F0);background:#fff;color:var(--navy,#1E2A4A);font:inherit;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
+.lw-btn:hover,.lw-btn:focus-visible{border-color:#F6B93B;outline:none}
+dialog.lw-notify{border:none;border-radius:18px;padding:0;max-width:420px;width:calc(100% - 32px);color:var(--ink,#1E293B);box-shadow:0 20px 60px rgba(30,42,74,.25)}
+dialog.lw-notify::backdrop{background:rgba(30,42,74,.45)}
+.lw-notify form{padding:20px 18px 18px;text-align:left;font-family:inherit}
+.lw-notify .lw-x{position:absolute;top:8px;right:8px;width:40px;height:40px;border:none;background:none;font-size:22px;color:var(--muted,#64748B);cursor:pointer;border-radius:50%}
 .lw-notify .who{font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#2B4C7E;margin:0 0 2px}
-.lw-notify h3{margin:0 0 12px;color:var(--navy,#1E2A4A);font-size:20px;line-height:1.25}
+.lw-notify h3{margin:0 36px 14px 0;color:var(--navy,#1E2A4A);font-size:20px;line-height:1.25}
 .lw-notify input[type=email]{font:inherit;font-size:17px;width:100%;padding:12px 14px;border:2px solid #D5DEEC;border-radius:14px;background:#fff;color:inherit;box-sizing:border-box}
 .lw-notify input[type=email]:focus-visible{outline:3px solid #F6B93B;outline-offset:1px;border-color:#F6B93B}
 .lw-notify label.tick{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:12px 0;cursor:pointer}
 .lw-notify label.tick input{width:22px;height:22px;accent-color:#1F6F78;flex:none;margin:1px 0 0}
-.lw-notify button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;font:inherit;font-weight:800;font-size:18px;background:var(--orange,#E8822A);color:#fff;box-shadow:0 4px 0 #B85F15}
-.lw-notify button:disabled{opacity:.5;cursor:default}
+.lw-notify button[type=submit]{width:100%;min-height:50px;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;font:inherit;font-weight:800;font-size:18px;background:var(--orange,#E8822A);color:#fff;box-shadow:0 4px 0 #B85F15}
+.lw-notify button[type=submit]:disabled{opacity:.5;cursor:default}
 .lw-notify .lw-msg{margin:10px 0 0;font-weight:700;font-size:15px;color:#1F6F78;min-height:1em}
 .lw-notify .small{font-size:13px;color:var(--muted,#64748B);margin:10px 0 0}
-.lw-notify .wa-row{font-size:14px;color:var(--muted,#64748B);margin:14px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.lw-notify a.wa{display:inline-block;padding:8px 14px;border-radius:14px;background:#1FA855;color:#fff;font-weight:800;text-decoration:none}
 .lw-grownup{margin-top:16px;padding-top:12px;border-top:2px dashed var(--line,#E2E8F0);font-size:15px;color:var(--muted,#64748B);text-align:center}
 .lw-grownup a{color:#2B4C7E;font-weight:700}
-@media(max-width:480px){.lw-notify button{width:100%}}
 /* /lw:notify */  /* lw:hero */
   /* hero + links (30 Nov): banner look from brand/channel/banner.html, as live HTML */
   .hero { position:relative; background:#FEFAF1; overflow:hidden; }
@@ -196,24 +198,5 @@
 
   <footer>Nothing is collected from children: scores stay in your own browser. Parents who sign up for alerts give only an email, never shared.<br>© 2026 Lesson Window. All rights reserved. Please share the link, not copies of these pages.</footer>
 </div>
-<script>/* lw:notify */
-document.querySelectorAll("form.lw-notify").forEach(function (f) {
-  f.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var m = f.querySelector(".lw-msg"), em = f.querySelector("input[type=email]"), ok = f.querySelector("label.tick input"), b = f.querySelector("button");
-    if (!em.value || !em.checkValidity()) { m.textContent = "Please type a valid email."; em.focus(); return; }
-    if (!ok.checked) { m.textContent = "Please tick the box."; ok.focus(); return; }
-    b.disabled = true; m.textContent = "Sending…";
-    fetch(f.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(f) })
-      .then(function (r) { return r.json(); })
-      .then(function (j) {
-        if (j.status !== "success") throw new Error("not ok");
-        f.querySelector(".lw-fields").hidden = true;
-        m.textContent = "✅ Nearly done! Check your inbox and tap the link to confirm.";
-      })
-      .catch(function () { b.disabled = false; m.textContent = "Sorry, that didn't work. Please try again."; });
-  });
-});
-/* /lw:notify */</script>
 </body>
 </html>

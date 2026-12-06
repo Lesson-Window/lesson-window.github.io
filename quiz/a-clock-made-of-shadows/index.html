@@ -228,22 +228,24 @@
 </style>
 <style>.brand a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px}.brand img.blogo{width:36px;height:36px;border-radius:50%;flex:none;box-shadow:0 2px 5px rgba(59,47,26,.18)}.brand span{white-space:nowrap}#starTotal{white-space:nowrap}@media(max-width:440px){.brand .qt{display:none}}.crumbs{font-size:14px;color:var(--muted);margin:2px 0 10px;line-height:1.6}.crumbs a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px dotted currentColor}.crumbs .sep{margin:0 6px;opacity:.6}</style>
 <style>/* lw:notify */
-.lw-notify{margin:22px 0 0;padding:16px;border-radius:18px;background:#EEF4FB;border:2px solid #D5DEEC;text-align:left;color:var(--ink,#1E293B)}
+.lw-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:2px solid var(--line,#E2E8F0);background:#fff;color:var(--navy,#1E2A4A);font:inherit;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
+.lw-btn:hover,.lw-btn:focus-visible{border-color:#F6B93B;outline:none}
+dialog.lw-notify{border:none;border-radius:18px;padding:0;max-width:420px;width:calc(100% - 32px);color:var(--ink,#1E293B);box-shadow:0 20px 60px rgba(30,42,74,.25)}
+dialog.lw-notify::backdrop{background:rgba(30,42,74,.45)}
+.lw-notify form{padding:20px 18px 18px;text-align:left;font-family:inherit}
+.lw-notify .lw-x{position:absolute;top:8px;right:8px;width:40px;height:40px;border:none;background:none;font-size:22px;color:var(--muted,#64748B);cursor:pointer;border-radius:50%}
 .lw-notify .who{font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#2B4C7E;margin:0 0 2px}
-.lw-notify h3{margin:0 0 12px;color:var(--navy,#1E2A4A);font-size:20px;line-height:1.25}
+.lw-notify h3{margin:0 36px 14px 0;color:var(--navy,#1E2A4A);font-size:20px;line-height:1.25}
 .lw-notify input[type=email]{font:inherit;font-size:17px;width:100%;padding:12px 14px;border:2px solid #D5DEEC;border-radius:14px;background:#fff;color:inherit;box-sizing:border-box}
 .lw-notify input[type=email]:focus-visible{outline:3px solid #F6B93B;outline-offset:1px;border-color:#F6B93B}
 .lw-notify label.tick{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:12px 0;cursor:pointer}
 .lw-notify label.tick input{width:22px;height:22px;accent-color:#1F6F78;flex:none;margin:1px 0 0}
-.lw-notify button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;font:inherit;font-weight:800;font-size:18px;background:var(--orange,#E8822A);color:#fff;box-shadow:0 4px 0 #B85F15}
-.lw-notify button:disabled{opacity:.5;cursor:default}
+.lw-notify button[type=submit]{width:100%;min-height:50px;padding:12px 26px;border-radius:999px;border:none;cursor:pointer;font:inherit;font-weight:800;font-size:18px;background:var(--orange,#E8822A);color:#fff;box-shadow:0 4px 0 #B85F15}
+.lw-notify button[type=submit]:disabled{opacity:.5;cursor:default}
 .lw-notify .lw-msg{margin:10px 0 0;font-weight:700;font-size:15px;color:#1F6F78;min-height:1em}
 .lw-notify .small{font-size:13px;color:var(--muted,#64748B);margin:10px 0 0}
-.lw-notify .wa-row{font-size:14px;color:var(--muted,#64748B);margin:14px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.lw-notify a.wa{display:inline-block;padding:8px 14px;border-radius:14px;background:#1FA855;color:#fff;font-weight:800;text-decoration:none}
 .lw-grownup{margin-top:16px;padding-top:12px;border-top:2px dashed var(--line,#E2E8F0);font-size:15px;color:var(--muted,#64748B);text-align:center}
 .lw-grownup a{color:#2B4C7E;font-weight:700}
-@media(max-width:480px){.lw-notify button{width:100%}}
 /* /lw:notify */</style>
 </head>
 <body>
@@ -275,9 +277,8 @@
       <div class="dlrow" id="dlRow"></div>
       <a class="all hidden" id="dlAll" target="_blank" rel="noopener">See all files in one folder →</a>
     </div>
-    <form class="lw-notify" id="lw-notify" action="https://app.kit.com/forms/10292715/subscriptions" method="post"><p class="who">For parents and teachers</p><h3>📬 Notify me when a new chapter is posted</h3><div class="lw-fields"><input type="email" name="email_address" autocomplete="email" placeholder="Your email" aria-label="Your email" required><label class="tick"><input type="checkbox" required> <span>I'm a parent or teacher (18+)</span></label><button type="submit">Sign up</button><p class="small">We keep only your email. Never shared. Unsubscribe any time.</p></div><p class="lw-msg" aria-live="polite"></p><p class="wa-row">Prefer WhatsApp? <a class="wa" href="https://whatsapp.com/channel/0029VbEu40A2phHKtlnTl51S" target="_blank" rel="noopener">Follow on WhatsApp</a></p></form>
     <div class="parentlink">
-      <button class="btn ghost" id="toParent">👨‍👩‍👧 Parent corner: see answers</button>
+      <button class="btn ghost" id="toParent">👨‍👩‍👧 Parent corner: see answers</button><button type="button" class="btn ghost" data-lw-open style="margin-left:6px">📬 Notify me</button>
       <a class="btn ghost hidden" id="moreLink" style="text-decoration:none;margin-left:6px">📚 More quizzes</a>
     </div>
     <p class="note" style="text-align:center;margin-top:18px">© 2026 Lesson Window. All rights reserved.</p>
@@ -307,7 +308,7 @@
       </div>
       <div class="row hidden" id="watchAgain"><a class="btn red" id="watchAgainLink" target="_blank" rel="noopener">▶ Watch the video again</a></div>
       <div class="row hidden" id="dlEnd"><a class="btn dlb" id="dlEndLink" target="_blank" rel="noopener">📄 Worksheet and revision notes</a></div>
-      <div class="lw-grownup">Grown-ups: <a href="#lw-notify" onclick="document.getElementById('toMap').click();setTimeout(function(){document.getElementById('lw-notify').scrollIntoView()},300);return false;">new chapters by email →</a></div>
+      <div class="lw-grownup">Grown-ups: <a href="#" data-lw-open>new chapters by email →</a></div>
       <div class="row"><button class="btn ghost" id="toMap">🗺️ All levels</button></div>
     </div>
   </section>
@@ -727,11 +728,20 @@ const QUIZ = {"id": "our-sky-a-clock-made-of-shadows", "title": "A Clock Made of
   if (location.hash === "#print" && !$("dlBox").classList.contains("hidden")) setTimeout(() => $("dlBox").scrollIntoView(), 60);
 })();
 </script>
+<dialog class="lw-notify" id="lw-notify" aria-label="New chapter alerts"><form action="https://app.kit.com/forms/10292715/subscriptions" method="post"><button type="button" class="lw-x" aria-label="Close">✕</button><p class="who">For parents and teachers</p><h3>📬 Notify me when a new chapter is posted</h3><div class="lw-fields"><input type="email" name="email_address" autocomplete="email" placeholder="Your email" aria-label="Your email" required><label class="tick"><input type="checkbox" required> <span>I'm a parent or teacher (18+)</span></label><button type="submit">Sign up</button><p class="small">We keep only your email. Never shared. Unsubscribe any time.</p></div><p class="lw-msg" aria-live="polite"></p></form></dialog>
 <script>/* lw:notify */
-document.querySelectorAll("form.lw-notify").forEach(function (f) {
+(function () {
+  var d = document.getElementById("lw-notify");
+  if (!d) return;
+  document.querySelectorAll("[data-lw-open]").forEach(function (b) {
+    b.addEventListener("click", function (e) { e.preventDefault(); d.showModal(); });
+  });
+  d.querySelector(".lw-x").addEventListener("click", function () { d.close(); });
+  d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+  var f = d.querySelector("form");
   f.addEventListener("submit", function (e) {
     e.preventDefault();
-    var m = f.querySelector(".lw-msg"), em = f.querySelector("input[type=email]"), ok = f.querySelector("label.tick input"), b = f.querySelector("button");
+    var m = f.querySelector(".lw-msg"), em = f.querySelector("input[type=email]"), ok = f.querySelector("label.tick input"), b = f.querySelector("button[type=submit]");
     if (!em.value || !em.checkValidity()) { m.textContent = "Please type a valid email."; em.focus(); return; }
     if (!ok.checked) { m.textContent = "Please tick the box."; ok.focus(); return; }
     b.disabled = true; m.textContent = "Sending…";
@@ -744,7 +754,7 @@ document.querySelectorAll("form.lw-notify").forEach(function (f) {
       })
       .catch(function () { b.disabled = false; m.textContent = "Sorry, that didn't work. Please try again."; });
   });
-});
+})();
 /* /lw:notify */</script>
 </body>
 </html>
