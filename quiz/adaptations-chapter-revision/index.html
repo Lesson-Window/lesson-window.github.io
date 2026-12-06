@@ -96,6 +96,13 @@
   .btn.dlb { background: #1F6F78; color: #fff; box-shadow: 0 4px 0 #154E55; text-decoration: none; font-size: 16px; min-height: 48px; padding: 10px 18px; }
   .btn.dlb:active { transform: translateY(3px); box-shadow: 0 1px 0 #154E55; }
   .dl a.all { display: inline-block; margin-top: 10px; color: var(--navy); font-weight: 700; font-size: 15px; }
+  /* Download from the site itself (Riaz, 6 Dec): tick the files, download them all at once */
+  .dlpick { display: flex; flex-direction: column; gap: 8px; max-width: 420px; margin: 0 auto 12px; text-align: left; }
+  .dlpick label { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 14px; background: #fff; font-weight: 700; color: var(--navy); cursor: pointer; font-size: 16px; }
+  .dlpick input { width: 22px; height: 22px; accent-color: #1F6F78; flex: none; }
+  .dlpick label span { flex: 1; }
+  .dlpick a.open { font-size: 14px; color: #1F6F78; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .dlmsg { margin-top: 8px; color: #1F6F78; font-weight: 700; font-size: 15px; min-height: 1em; }
 
   /* play */
   .bar { height: 14px; background: #EDE7DA; border-radius: 999px; overflow: hidden; margin: 6px 0 16px; }
@@ -219,17 +226,19 @@
     details.lv > .ans { display: block; }
   }
 </style>
+<style>.brand a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px}.brand img.blogo{width:36px;height:36px;border-radius:50%;flex:none;box-shadow:0 2px 5px rgba(59,47,26,.18)}.brand span{white-space:nowrap}#starTotal{white-space:nowrap}@media(max-width:440px){.brand .qt{display:none}}.crumbs{font-size:14px;color:var(--muted);margin:2px 0 10px;line-height:1.6}.crumbs a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px dotted currentColor}.crumbs .sep{margin:0 6px;opacity:.6}</style>
 </head>
 <body>
 <canvas id="fx"></canvas>
 <div class="wrap">
   <header class="top">
-    <div class="brand"><b>Lesson Window</b> · Quiz time</div>
+    <div class="brand"><a href="/"><img class="blogo" src="/assets/logo-256.png" width="36" height="36" alt="Lesson Window logo"><span><b>Lesson Window</b><span class="qt"> · Quiz time</span></span></a></div>
     <div style="display:flex;gap:8px;align-items:center">
       <span class="pill" id="starTotal" title="Stars earned">⭐ 0</span>
       <button class="iconbtn" id="soundBtn" aria-label="Sound on or off">🔊</button>
     </div>
   </header>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">🏠 Home</a><span class="sep">›</span><a href="/primary-science/">Primary Science</a><span class="sep">›</span><a href="/primary-science/#adaptations-in-animals">Adaptations in Animals</a></nav>
 
   <!-- HOME -->
   <section id="home">
@@ -311,7 +320,7 @@
 </div>
 
 <script>
-const QUIZ = {"id": "adaptations-chapter-revision", "title": "Adaptations in Animals: Chapter Revision Quiz", "subtitle": "Adaptations in Animals · Science", "mascot": "🐪", "sources": "Chapter revision: the most important questions from the textbook chapter (pp. 25–38), all six parts.", "levels": [{"title": "Quick check", "icon": "⚡", "type": "mcq", "intro": "Tap the right answer.", "items": [{"q": "How do frogs breathe when they are under water?", "options": ["Through their skin", "With gills", "They hold their breath for days"], "answer": 0, "why": "Frogs use lungs on land and breathe through their moist skin in water."}, {"q": "What is the thick layer of fat under the skin of a polar bear called?", "options": ["Fur", "Blubber", "Scales"], "answer": 1, "why": "Blubber keeps the animal warm and stores energy."}, {"q": "A tapeworm lives inside another animal and harms it. It is a:", "options": ["Scavenger", "Parasite", "Herbivore"], "answer": 1, "why": "A parasite lives on or inside a host and takes its food from it."}, {"q": "A tail that can hold on to branches, like a fifth limb, is called a:", "options": ["Prehensile tail", "Streamlined tail", "Flat tail"], "answer": 0, "why": "Spider monkeys and chameleons use a prehensile tail to grip branches."}, {"q": "Some animals rest through very hot, dry weather. This is called:", "options": ["Hibernation", "Migration", "Aestivation"], "answer": 2, "why": "Aestivation is for hot, dry times. Hibernation is for the cold winter."}, {"q": "Animals that eat both plants and animals are called:", "options": ["Omnivores", "Carnivores", "Herbivores"], "answer": 0, "why": "Humans, bears and crows are omnivores."}, {"q": "An animal that no longer lives anywhere on Earth is:", "options": ["Endangered", "Extinct", "Migratory"], "answer": 1, "why": "The dodo is extinct. Endangered animals, like the tiger, are still alive but in danger."}]}, {"title": "True or false", "icon": "✅", "type": "tf", "intro": "Is it true or false?", "items": [{"q": "Desert animals have ways to save water in their bodies.", "answer": true, "why": "Deserts have very little water, so desert animals save every drop."}, {"q": "An animal's natural home is its habitat.", "answer": true, "why": "A habitat gives an animal food, safety and a place to raise its young."}, {"q": "Spider monkeys live in the desert.", "answer": false, "why": "The spider monkey lives on trees. It is an arboreal animal."}, {"q": "Fish can live on land as well as in water.", "answer": false, "why": "Fish live only in water and breathe with gills. Frogs live on land and in water."}, {"q": "Hollow bones help birds to fly.", "answer": true, "why": "Hollow bones make a bird's body light."}]}, {"title": "Fill the blanks", "icon": "✏️", "type": "fill", "intro": "Pick the right word.", "bank": ["Arctic tern", "salamander", "giant panda", "Bats", "scavengers"], "items": [{"q": "The ___ is a bird that migrates very long distances.", "answer": "Arctic tern", "why": "The Arctic tern flies between the far north and the far south every year."}, {"q": "A ___ is an amphibian.", "answer": "salamander", "why": "Frogs, toads and salamanders live both on land and in water."}, {"q": "The ___ feeds mainly on bamboo.", "answer": "giant panda", "why": "Pandas eat bamboo shoots, stems and leaves."}, {"q": "___ fly on wings made of thin skin.", "answer": "Bats", "why": "A bat's wing is skin stretched over its long finger bones."}, {"q": "Animals that eat dead animals are called ___.", "answer": "scavengers", "why": "Vultures and hyenas are scavengers."}]}, {"title": "Staying safe", "icon": "🛡️", "type": "match", "intro": "How does each animal protect itself? Tap the animal, then its trick.", "items": [{"left": "Porcupine", "right": "Sharp spines on its body"}, {"left": "Pufferfish", "right": "Blows itself up into a spiky ball"}, {"left": "Stick insect", "right": "Looks just like a twig"}, {"left": "Cuttlefish", "right": "Squirts ink and escapes"}, {"left": "Tortoise", "right": "Hides inside its hard shell"}]}, {"title": "Where does it live?", "icon": "🗂️", "type": "sort", "intro": "Sort each animal into its habitat group.", "groups": ["Terrestrial (land)", "Aquatic (water)", "Amphibian (land and water)", "Arboreal (trees)", "Aerial (air)"], "items": [{"q": "Tiger", "answer": "Terrestrial (land)"}, {"q": "Camel", "answer": "Terrestrial (land)"}, {"q": "Whale", "answer": "Aquatic (water)"}, {"q": "Toad", "answer": "Amphibian (land and water)"}, {"q": "Spider monkey", "answer": "Arboreal (trees)"}, {"q": "Squirrel", "answer": "Arboreal (trees)", "why": "A squirrel lives on trees, so it is arboreal."}, {"q": "Sparrow", "answer": "Aerial (air)", "why": "A sparrow nests in trees, but it flies, so it is aerial."}, {"q": "Bat", "answer": "Aerial (air)"}]}], "more": "https://lessonwindow.com/primary-science/", "downloads": {"folder": "https://drive.google.com/drive/folders/1S6WpdbBKtJ24Pf1fNVU_zZYkDoie_8Mw?usp=sharing", "files": [{"label": "📝 Worksheet", "url": "https://drive.google.com/file/d/1AyyJH1fzhGiVymSlAkdMZ8LmrBad6gvC/view?usp=sharing"}, {"label": "📖 Revision notes", "url": "https://drive.google.com/file/d/1ZAZX5fUk1ljqa3Kt9g929fhOPArFZXbg/view?usp=sharing"}]}};
+const QUIZ = {"id": "adaptations-chapter-revision", "title": "Adaptations in Animals: Chapter Revision Quiz", "subtitle": "Adaptations in Animals · Science", "mascot": "🐪", "sources": "Chapter revision: the most important questions from the textbook chapter (pp. 25–38), all six parts.", "levels": [{"title": "Quick check", "icon": "⚡", "type": "mcq", "intro": "Tap the right answer.", "items": [{"q": "How do frogs breathe when they are under water?", "options": ["Through their skin", "With gills", "They hold their breath for days"], "answer": 0, "why": "Frogs use lungs on land and breathe through their moist skin in water."}, {"q": "What is the thick layer of fat under the skin of a polar bear called?", "options": ["Fur", "Blubber", "Scales"], "answer": 1, "why": "Blubber keeps the animal warm and stores energy."}, {"q": "A tapeworm lives inside another animal and harms it. It is a:", "options": ["Scavenger", "Parasite", "Herbivore"], "answer": 1, "why": "A parasite lives on or inside a host and takes its food from it."}, {"q": "A tail that can hold on to branches, like a fifth limb, is called a:", "options": ["Prehensile tail", "Streamlined tail", "Flat tail"], "answer": 0, "why": "Spider monkeys and chameleons use a prehensile tail to grip branches."}, {"q": "Some animals rest through very hot, dry weather. This is called:", "options": ["Hibernation", "Migration", "Aestivation"], "answer": 2, "why": "Aestivation is for hot, dry times. Hibernation is for the cold winter."}, {"q": "Animals that eat both plants and animals are called:", "options": ["Omnivores", "Carnivores", "Herbivores"], "answer": 0, "why": "Humans, bears and crows are omnivores."}, {"q": "An animal that no longer lives anywhere on Earth is:", "options": ["Endangered", "Extinct", "Migratory"], "answer": 1, "why": "The dodo is extinct. Endangered animals, like the tiger, are still alive but in danger."}]}, {"title": "True or false", "icon": "✅", "type": "tf", "intro": "Is it true or false?", "items": [{"q": "Desert animals have ways to save water in their bodies.", "answer": true, "why": "Deserts have very little water, so desert animals save every drop."}, {"q": "An animal's natural home is its habitat.", "answer": true, "why": "A habitat gives an animal food, safety and a place to raise its young."}, {"q": "Spider monkeys live in the desert.", "answer": false, "why": "The spider monkey lives on trees. It is an arboreal animal."}, {"q": "Fish can live on land as well as in water.", "answer": false, "why": "Fish live only in water and breathe with gills. Frogs live on land and in water."}, {"q": "Hollow bones help birds to fly.", "answer": true, "why": "Hollow bones make a bird's body light."}]}, {"title": "Fill the blanks", "icon": "✏️", "type": "fill", "intro": "Pick the right word.", "bank": ["Arctic tern", "salamander", "giant panda", "Bats", "scavengers"], "items": [{"q": "The ___ is a bird that migrates very long distances.", "answer": "Arctic tern", "why": "The Arctic tern flies between the far north and the far south every year."}, {"q": "A ___ is an amphibian.", "answer": "salamander", "why": "Frogs, toads and salamanders live both on land and in water."}, {"q": "The ___ feeds mainly on bamboo.", "answer": "giant panda", "why": "Pandas eat bamboo shoots, stems and leaves."}, {"q": "___ fly on wings made of thin skin.", "answer": "Bats", "why": "A bat's wing is skin stretched over its long finger bones."}, {"q": "Animals that eat dead animals are called ___.", "answer": "scavengers", "why": "Vultures and hyenas are scavengers."}]}, {"title": "Staying safe", "icon": "🛡️", "type": "match", "intro": "How does each animal protect itself? Tap the animal, then its trick.", "items": [{"left": "Porcupine", "right": "Sharp spines on its body"}, {"left": "Pufferfish", "right": "Blows itself up into a spiky ball"}, {"left": "Stick insect", "right": "Looks just like a twig"}, {"left": "Cuttlefish", "right": "Squirts ink and escapes"}, {"left": "Tortoise", "right": "Hides inside its hard shell"}]}, {"title": "Where does it live?", "icon": "🗂️", "type": "sort", "intro": "Sort each animal into its habitat group.", "groups": ["Terrestrial (land)", "Aquatic (water)", "Amphibian (land and water)", "Arboreal (trees)", "Aerial (air)"], "items": [{"q": "Tiger", "answer": "Terrestrial (land)"}, {"q": "Camel", "answer": "Terrestrial (land)"}, {"q": "Whale", "answer": "Aquatic (water)"}, {"q": "Toad", "answer": "Amphibian (land and water)"}, {"q": "Spider monkey", "answer": "Arboreal (trees)"}, {"q": "Squirrel", "answer": "Arboreal (trees)", "why": "A squirrel lives on trees, so it is arboreal."}, {"q": "Sparrow", "answer": "Aerial (air)", "why": "A sparrow nests in trees, but it flies, so it is aerial."}, {"q": "Bat", "answer": "Aerial (air)"}]}], "more": "https://lessonwindow.com/primary-science/", "downloads": {"site": true, "files": [{"label": "📝 Worksheet", "url": "/pdf/adaptations-chapter-revision/worksheet.pdf", "name": "Worksheet - Adaptations in Animals Chapter Revision Quiz.pdf"}, {"label": "📖 Revision notes", "url": "/pdf/adaptations-chapter-revision/revision.pdf", "name": "Revision Notes - Adaptations in Animals Chapter Revision Quiz.pdf"}]}};
 
 (function () {
   "use strict";
@@ -384,7 +393,42 @@ const QUIZ = {"id": "adaptations-chapter-revision", "title": "Adaptations in Ani
     $("hMascot").textContent = QUIZ.mascot || "🌟";
     if (QUIZ.safety) { $("hSafety").textContent = "⚠️ " + QUIZ.safety; $("hSafety").classList.remove("hidden"); }
     if (QUIZ.video) { $("watchFirstLink").href = QUIZ.video; $("watchFirst").classList.remove("hidden"); }
-    if (QUIZ.downloads && QUIZ.downloads.files && QUIZ.downloads.files.length) {
+    if (QUIZ.downloads && QUIZ.downloads.site && QUIZ.downloads.files && QUIZ.downloads.files.length) {
+      // PDFs served from this site (lessonwindow.com/pdf/<slug>/): tick boxes + one download button, no other site
+      const files = QUIZ.downloads.files, row = $("dlRow"); row.innerHTML = "";
+      $("dlBox").querySelector("p").textContent = "Free and printable. Tick what you want, then download. Tap Open to view or print one.";
+      const pick = el("div", "dlpick");
+      const boxes = files.map((f) => {
+        const lab = el("label"), cb = el("input"); cb.type = "checkbox"; cb.checked = true;
+        const op = el("a", "open", "Open ↗"); op.href = f.url; op.target = "_blank"; op.rel = "noopener";
+        op.onclick = (e) => e.stopPropagation();
+        lab.appendChild(cb); lab.appendChild(el("span", null, f.label)); lab.appendChild(op); pick.appendChild(lab);
+        return cb;
+      });
+      row.style.flexDirection = "column"; row.appendChild(pick);
+      const btns = el("div", "dlrow");
+      const go = el("button", "btn dlb", "⬇ Download selected"), tog = el("button", "btn ghost", "Select none");
+      const msg = el("div", "dlmsg");
+      const sync = () => { const n = boxes.filter((b) => b.checked).length; go.disabled = !n;
+        go.textContent = n === files.length && n > 1 ? "⬇ Download all " + n : "⬇ Download selected" + (n ? " (" + n + ")" : "");
+        tog.textContent = n === files.length ? "Select none" : "Select all"; };
+      boxes.forEach((b) => b.onchange = sync);
+      tog.onclick = () => { const all = boxes.every((b) => b.checked); boxes.forEach((b) => b.checked = !all); sync(); };
+      go.onclick = async () => {
+        const chosen = files.filter((_, i) => boxes[i].checked);
+        for (const f of chosen) {
+          const a = document.createElement("a"); a.href = f.url; a.download = f.name || ""; document.body.appendChild(a); a.click(); a.remove();
+          await new Promise((r) => setTimeout(r, 600));  // one at a time, so the browser saves every file
+        }
+        msg.textContent = "✅ " + chosen.length + " file" + (chosen.length > 1 ? "s" : "") + " downloaded. Check your Downloads folder.";
+      };
+      btns.appendChild(go); btns.appendChild(tog); row.appendChild(btns); row.appendChild(msg); sync();
+      $("dlBox").classList.remove("hidden");
+      $("dlEndLink").href = "#print";
+      $("dlEndLink").removeAttribute("target");
+      $("dlEndLink").onclick = (e) => { e.preventDefault(); renderHome(); setTimeout(() => $("dlBox").scrollIntoView({ behavior: "smooth" }), 60); };
+      $("dlEnd").classList.remove("hidden");
+    } else if (QUIZ.downloads && QUIZ.downloads.files && QUIZ.downloads.files.length) {
       const row = $("dlRow"); row.innerHTML = "";
       QUIZ.downloads.files.forEach((f) => {
         const a = el("a", "btn dlb", f.label); a.href = f.url; a.target = "_blank"; a.rel = "noopener"; row.appendChild(a);
@@ -660,6 +704,7 @@ const QUIZ = {"id": "adaptations-chapter-revision", "title": "Adaptations in Ani
 
   paintSound();
   renderHome();
+  if (location.hash === "#print" && !$("dlBox").classList.contains("hidden")) setTimeout(() => $("dlBox").scrollIntoView(), 60);
 })();
 </script>
 </body>

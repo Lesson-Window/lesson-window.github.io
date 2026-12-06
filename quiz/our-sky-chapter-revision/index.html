@@ -96,6 +96,13 @@
   .btn.dlb { background: #1F6F78; color: #fff; box-shadow: 0 4px 0 #154E55; text-decoration: none; font-size: 16px; min-height: 48px; padding: 10px 18px; }
   .btn.dlb:active { transform: translateY(3px); box-shadow: 0 1px 0 #154E55; }
   .dl a.all { display: inline-block; margin-top: 10px; color: var(--navy); font-weight: 700; font-size: 15px; }
+  /* Download from the site itself (Riaz, 6 Dec): tick the files, download them all at once */
+  .dlpick { display: flex; flex-direction: column; gap: 8px; max-width: 420px; margin: 0 auto 12px; text-align: left; }
+  .dlpick label { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 14px; background: #fff; font-weight: 700; color: var(--navy); cursor: pointer; font-size: 16px; }
+  .dlpick input { width: 22px; height: 22px; accent-color: #1F6F78; flex: none; }
+  .dlpick label span { flex: 1; }
+  .dlpick a.open { font-size: 14px; color: #1F6F78; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .dlmsg { margin-top: 8px; color: #1F6F78; font-weight: 700; font-size: 15px; min-height: 1em; }
 
   /* play */
   .bar { height: 14px; background: #EDE7DA; border-radius: 999px; overflow: hidden; margin: 6px 0 16px; }
@@ -219,17 +226,19 @@
     details.lv > .ans { display: block; }
   }
 </style>
+<style>.brand a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px}.brand img.blogo{width:36px;height:36px;border-radius:50%;flex:none;box-shadow:0 2px 5px rgba(59,47,26,.18)}.brand span{white-space:nowrap}#starTotal{white-space:nowrap}@media(max-width:440px){.brand .qt{display:none}}.crumbs{font-size:14px;color:var(--muted);margin:2px 0 10px;line-height:1.6}.crumbs a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px dotted currentColor}.crumbs .sep{margin:0 6px;opacity:.6}</style>
 </head>
 <body>
 <canvas id="fx"></canvas>
 <div class="wrap">
   <header class="top">
-    <div class="brand"><b>Lesson Window</b> · Quiz time</div>
+    <div class="brand"><a href="/"><img class="blogo" src="/assets/logo-256.png" width="36" height="36" alt="Lesson Window logo"><span><b>Lesson Window</b><span class="qt"> · Quiz time</span></span></a></div>
     <div style="display:flex;gap:8px;align-items:center">
       <span class="pill" id="starTotal" title="Stars earned">⭐ 0</span>
       <button class="iconbtn" id="soundBtn" aria-label="Sound on or off">🔊</button>
     </div>
   </header>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">🏠 Home</a><span class="sep">›</span><a href="/primary-science/">Primary Science</a><span class="sep">›</span><a href="/primary-science/#our-sky">Our Sky</a></nav>
 
   <!-- HOME -->
   <section id="home">
@@ -311,7 +320,7 @@
 </div>
 
 <script>
-const QUIZ = {"id": "our-sky-chapter-revision", "title": "Our Sky: Chapter Revision Quiz", "subtitle": "Our Sky · Science", "mascot": "🌤️", "sources": "Chapter revision: the most important questions from the textbook chapter (pp. 152–163), all five parts.", "levels": [{"title": "Quick check", "icon": "⚡", "type": "mcq", "intro": "Tap the right answer.", "items": [{"q": "What is the brightest object in the sky?", "options": ["The Moon", "The Sun", "A star"], "answer": 1, "why": "The Sun is so bright that we cannot see other stars while it is up."}, {"q": "In which direction does the Sun appear to rise?", "options": ["West", "East", "Overhead"], "answer": 1, "why": "The Sun appears in the East in the morning and moves towards the West."}, {"q": "When is your shadow the shortest?", "options": ["In the morning", "At noon", "In the evening"], "answer": 1, "why": "At noon the Sun is overhead, so shadows are short."}, {"q": "What do we call an old device that tells the time using a shadow?", "options": ["A sundial", "A torch", "A calendar"], "answer": 0, "why": "A sundial tells the time from where the shadow falls."}, {"q": "Who built the Jantar Mantar?", "options": ["Raja Jai Singh", "Mahatma Gandhi", "Vikram Sarabhai"], "answer": 0, "why": "Raja Jai Singh of Jaipur built the Jantar Mantar. Its giant sundial is the Samrat Yantra."}, {"q": "What is the full Moon night called?", "options": ["Amavasya", "Poornima", "Diwali"], "answer": 1, "why": "Full Moon is Poornima. No Moon is Amavasya."}, {"q": "Which Indian lander landed on the Moon on 23 August 2023?", "options": ["Vikram", "Aryabhata", "Saptarshi"], "answer": 0, "why": "The Vikram Lander of the Chandrayaan mission landed on the Moon and collected data."}]}, {"title": "True or false", "icon": "✅", "type": "tf", "intro": "Is it true or false?", "items": [{"q": "Your shadow is long in the morning.", "answer": true, "why": "Shadows are long in the morning, short at noon and long again in the evening."}, {"q": "Evening shadows fall in the opposite direction to morning shadows.", "answer": true, "why": "The Sun appears to move from East to West, so the shadow swings round."}, {"q": "An object closer to the torch makes a bigger shadow.", "answer": true, "why": "Move the object closer to the light and its shadow grows."}, {"q": "Diwali is celebrated on a full Moon night.", "answer": false, "why": "Diwali is on a no-Moon day (Amavasya). Rakshabandhan is on a full Moon."}, {"q": "The Moon looks the same shape every night.", "answer": false, "why": "Its shape changes: a full circle, a letter C, half, or not seen at all."}]}, {"title": "Fill the blanks", "icon": "✏️", "type": "fill", "intro": "Pick the right word.", "bank": ["West", "shadow", "Amavasya", "light and heat", "calendars"], "items": [{"q": "The Sun gives us ___.", "answer": "light and heat", "why": "Sunlight lights our day and warms the Earth."}, {"q": "In the evening, the Sun appears to go down in the ___.", "answer": "West", "why": "East in the morning, overhead at noon, West in the evening."}, {"q": "The night when the Moon cannot be seen is called ___.", "answer": "Amavasya", "why": "Amavasya is the new Moon."}, {"q": "Ancient people counted days by the Moon's shape. This gave us the first ___.", "answer": "calendars", "why": "The Moon's shapes repeat, so people used them to count days."}, {"q": "Riddle: \"Only one colour, but not one size; appears with light.\" The answer is a ___.", "answer": "shadow", "why": "A shadow is always dark and changes size, and it needs light to appear."}]}, {"title": "Match the pairs", "icon": "🔗", "type": "match", "intro": "Tap a word, then tap what matches it.", "items": [{"left": "Morning", "right": "Sun in the East, long shadow"}, {"left": "Noon", "right": "Sun overhead, short shadow"}, {"left": "Poornima", "right": "Full Moon"}, {"left": "Rakshabandhan", "right": "Celebrated on a full Moon"}, {"left": "Eid", "right": "When the Moon is first seen after a new Moon"}]}], "more": "https://lessonwindow.com/primary-science/", "downloads": {"folder": "https://drive.google.com/drive/folders/1Ca_AH5UDElIukFlx1MkQVaM1OJwyp8ig?usp=sharing", "files": [{"label": "📝 Worksheet", "url": "https://drive.google.com/file/d/1fhDckOAF5w6Wj9meTcRv87g9svEOvaxQ/view?usp=sharing"}, {"label": "📖 Revision notes", "url": "https://drive.google.com/file/d/1RGKK74sTjJZ0LpouCPy_ff0SKPLqQlTx/view?usp=sharing"}]}};
+const QUIZ = {"id": "our-sky-chapter-revision", "title": "Our Sky: Chapter Revision Quiz", "subtitle": "Our Sky · Science", "mascot": "🌤️", "sources": "Chapter revision: the most important questions from the textbook chapter (pp. 152–163), all five parts.", "levels": [{"title": "Quick check", "icon": "⚡", "type": "mcq", "intro": "Tap the right answer.", "items": [{"q": "What is the brightest object in the sky?", "options": ["The Moon", "The Sun", "A star"], "answer": 1, "why": "The Sun is so bright that we cannot see other stars while it is up."}, {"q": "In which direction does the Sun appear to rise?", "options": ["West", "East", "Overhead"], "answer": 1, "why": "The Sun appears in the East in the morning and moves towards the West."}, {"q": "When is your shadow the shortest?", "options": ["In the morning", "At noon", "In the evening"], "answer": 1, "why": "At noon the Sun is overhead, so shadows are short."}, {"q": "What do we call an old device that tells the time using a shadow?", "options": ["A sundial", "A torch", "A calendar"], "answer": 0, "why": "A sundial tells the time from where the shadow falls."}, {"q": "Who built the Jantar Mantar?", "options": ["Raja Jai Singh", "Mahatma Gandhi", "Vikram Sarabhai"], "answer": 0, "why": "Raja Jai Singh of Jaipur built the Jantar Mantar. Its giant sundial is the Samrat Yantra."}, {"q": "What is the full Moon night called?", "options": ["Amavasya", "Poornima", "Diwali"], "answer": 1, "why": "Full Moon is Poornima. No Moon is Amavasya."}, {"q": "Which Indian lander landed on the Moon on 23 August 2023?", "options": ["Vikram", "Aryabhata", "Saptarshi"], "answer": 0, "why": "The Vikram Lander of the Chandrayaan mission landed on the Moon and collected data."}]}, {"title": "True or false", "icon": "✅", "type": "tf", "intro": "Is it true or false?", "items": [{"q": "Your shadow is long in the morning.", "answer": true, "why": "Shadows are long in the morning, short at noon and long again in the evening."}, {"q": "Evening shadows fall in the opposite direction to morning shadows.", "answer": true, "why": "The Sun appears to move from East to West, so the shadow swings round."}, {"q": "An object closer to the torch makes a bigger shadow.", "answer": true, "why": "Move the object closer to the light and its shadow grows."}, {"q": "Diwali is celebrated on a full Moon night.", "answer": false, "why": "Diwali is on a no-Moon day (Amavasya). Rakshabandhan is on a full Moon."}, {"q": "The Moon looks the same shape every night.", "answer": false, "why": "Its shape changes: a full circle, a letter C, half, or not seen at all."}]}, {"title": "Fill the blanks", "icon": "✏️", "type": "fill", "intro": "Pick the right word.", "bank": ["West", "shadow", "Amavasya", "light and heat", "calendars"], "items": [{"q": "The Sun gives us ___.", "answer": "light and heat", "why": "Sunlight lights our day and warms the Earth."}, {"q": "In the evening, the Sun appears to go down in the ___.", "answer": "West", "why": "East in the morning, overhead at noon, West in the evening."}, {"q": "The night when the Moon cannot be seen is called ___.", "answer": "Amavasya", "why": "Amavasya is the new Moon."}, {"q": "Ancient people counted days by the Moon's shape. This gave us the first ___.", "answer": "calendars", "why": "The Moon's shapes repeat, so people used them to count days."}, {"q": "Riddle: \"Only one colour, but not one size; appears with light.\" The answer is a ___.", "answer": "shadow", "why": "A shadow is always dark and changes size, and it needs light to appear."}]}, {"title": "Match the pairs", "icon": "🔗", "type": "match", "intro": "Tap a word, then tap what matches it.", "items": [{"left": "Morning", "right": "Sun in the East, long shadow"}, {"left": "Noon", "right": "Sun overhead, short shadow"}, {"left": "Poornima", "right": "Full Moon"}, {"left": "Rakshabandhan", "right": "Celebrated on a full Moon"}, {"left": "Eid", "right": "When the Moon is first seen after a new Moon"}]}], "more": "https://lessonwindow.com/primary-science/", "downloads": {"site": true, "files": [{"label": "📝 Worksheet", "url": "/pdf/our-sky-chapter-revision/worksheet.pdf", "name": "Worksheet - Our Sky Chapter Revision Quiz.pdf"}, {"label": "📖 Revision notes", "url": "/pdf/our-sky-chapter-revision/revision.pdf", "name": "Revision Notes - Our Sky Chapter Revision Quiz.pdf"}]}};
 
 (function () {
   "use strict";
@@ -384,7 +393,42 @@ const QUIZ = {"id": "our-sky-chapter-revision", "title": "Our Sky: Chapter Revis
     $("hMascot").textContent = QUIZ.mascot || "🌟";
     if (QUIZ.safety) { $("hSafety").textContent = "⚠️ " + QUIZ.safety; $("hSafety").classList.remove("hidden"); }
     if (QUIZ.video) { $("watchFirstLink").href = QUIZ.video; $("watchFirst").classList.remove("hidden"); }
-    if (QUIZ.downloads && QUIZ.downloads.files && QUIZ.downloads.files.length) {
+    if (QUIZ.downloads && QUIZ.downloads.site && QUIZ.downloads.files && QUIZ.downloads.files.length) {
+      // PDFs served from this site (lessonwindow.com/pdf/<slug>/): tick boxes + one download button, no other site
+      const files = QUIZ.downloads.files, row = $("dlRow"); row.innerHTML = "";
+      $("dlBox").querySelector("p").textContent = "Free and printable. Tick what you want, then download. Tap Open to view or print one.";
+      const pick = el("div", "dlpick");
+      const boxes = files.map((f) => {
+        const lab = el("label"), cb = el("input"); cb.type = "checkbox"; cb.checked = true;
+        const op = el("a", "open", "Open ↗"); op.href = f.url; op.target = "_blank"; op.rel = "noopener";
+        op.onclick = (e) => e.stopPropagation();
+        lab.appendChild(cb); lab.appendChild(el("span", null, f.label)); lab.appendChild(op); pick.appendChild(lab);
+        return cb;
+      });
+      row.style.flexDirection = "column"; row.appendChild(pick);
+      const btns = el("div", "dlrow");
+      const go = el("button", "btn dlb", "⬇ Download selected"), tog = el("button", "btn ghost", "Select none");
+      const msg = el("div", "dlmsg");
+      const sync = () => { const n = boxes.filter((b) => b.checked).length; go.disabled = !n;
+        go.textContent = n === files.length && n > 1 ? "⬇ Download all " + n : "⬇ Download selected" + (n ? " (" + n + ")" : "");
+        tog.textContent = n === files.length ? "Select none" : "Select all"; };
+      boxes.forEach((b) => b.onchange = sync);
+      tog.onclick = () => { const all = boxes.every((b) => b.checked); boxes.forEach((b) => b.checked = !all); sync(); };
+      go.onclick = async () => {
+        const chosen = files.filter((_, i) => boxes[i].checked);
+        for (const f of chosen) {
+          const a = document.createElement("a"); a.href = f.url; a.download = f.name || ""; document.body.appendChild(a); a.click(); a.remove();
+          await new Promise((r) => setTimeout(r, 600));  // one at a time, so the browser saves every file
+        }
+        msg.textContent = "✅ " + chosen.length + " file" + (chosen.length > 1 ? "s" : "") + " downloaded. Check your Downloads folder.";
+      };
+      btns.appendChild(go); btns.appendChild(tog); row.appendChild(btns); row.appendChild(msg); sync();
+      $("dlBox").classList.remove("hidden");
+      $("dlEndLink").href = "#print";
+      $("dlEndLink").removeAttribute("target");
+      $("dlEndLink").onclick = (e) => { e.preventDefault(); renderHome(); setTimeout(() => $("dlBox").scrollIntoView({ behavior: "smooth" }), 60); };
+      $("dlEnd").classList.remove("hidden");
+    } else if (QUIZ.downloads && QUIZ.downloads.files && QUIZ.downloads.files.length) {
       const row = $("dlRow"); row.innerHTML = "";
       QUIZ.downloads.files.forEach((f) => {
         const a = el("a", "btn dlb", f.label); a.href = f.url; a.target = "_blank"; a.rel = "noopener"; row.appendChild(a);
@@ -660,6 +704,7 @@ const QUIZ = {"id": "our-sky-chapter-revision", "title": "Our Sky: Chapter Revis
 
   paintSound();
   renderHome();
+  if (location.hash === "#print" && !$("dlBox").classList.contains("hidden")) setTimeout(() => $("dlBox").scrollIntoView(), 60);
 })();
 </script>
 </body>
