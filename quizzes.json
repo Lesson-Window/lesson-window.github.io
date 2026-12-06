@@ -245,5 +245,18 @@
   "items": 27,
   "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/chapter-review",
   "thumb": ""
+ },
+ {
+  "slug": "food-health-chapter-revision",
+  "review": true,
+  "title": "Food and Health: Chapter Revision Quiz",
+  "video": "",
+  "pdf": "https://drive.google.com/drive/folders/1Yy_SCPANZkIJ6kVX0BtaW91rx9d9SWmd?usp=sharing",
+  "mascot": "🥗",
+  "chapter": "Food and Health",
+  "levels": 5,
+  "items": 29,
+  "order": "subjects/science-evs/pinnacle-05-food-and-health/chapter-review",
+  "thumb": ""
  }
 ]
