@@ -260,58 +260,6 @@
   "thumb": "/assets/thumbs/fuel-build-and-protect.jpg?v=1796654194"
  },
  {
-  "slug": "fuel-for-the-body-carbohydrates-and-fats",
-  "review": false,
-  "title": "Fuel for the Body: Carbohydrates and Fats",
-  "video": "",
-  "pdf": "/quiz/fuel-for-the-body-carbohydrates-and-fats/#print",
-  "mascot": "🍌",
-  "chapter": "Food and Health",
-  "levels": 6,
-  "items": 45,
-  "order": "subjects/science-evs/pinnacle-05-food-and-health/01-nutrients-and-energy/videos/01-fuel-for-the-body-carbohydrates-and-fats",
-  "thumb": ""
- },
- {
-  "slug": "builders-and-protectors-proteins-vitamins-and-minerals",
-  "review": false,
-  "title": "Builders and Protectors: Proteins, Vitamins and Minerals",
-  "video": "",
-  "pdf": "/quiz/builders-and-protectors-proteins-vitamins-and-minerals/#print",
-  "mascot": "🥚",
-  "chapter": "Food and Health",
-  "levels": 6,
-  "items": 45,
-  "order": "subjects/science-evs/pinnacle-05-food-and-health/02-proteins-vitamins-and-minerals/videos/01-builders-and-protectors-proteins-vitamins-and-minerals",
-  "thumb": ""
- },
- {
-  "slug": "the-balanced-plate-water-roughage-milk-and-exercise",
-  "review": false,
-  "title": "The Balanced Plate: Water, Roughage, Milk and Exercise",
-  "video": "",
-  "pdf": "/quiz/the-balanced-plate-water-roughage-milk-and-exercise/#print",
-  "mascot": "🥗",
-  "chapter": "Food and Health",
-  "levels": 6,
-  "items": 45,
-  "order": "subjects/science-evs/pinnacle-05-food-and-health/03-balanced-diet/videos/01-the-balanced-plate-water-roughage-milk-and-exercise",
-  "thumb": ""
- },
- {
-  "slug": "cook-it-right-keep-it-safe-cooking-and-preserving-food",
-  "review": false,
-  "title": "Cook It Right, Keep It Safe: Cooking and Preserving Food",
-  "video": "",
-  "pdf": "/quiz/cook-it-right-keep-it-safe-cooking-and-preserving-food/#print",
-  "mascot": "🍲",
-  "chapter": "Food and Health",
-  "levels": 6,
-  "items": 45,
-  "order": "subjects/science-evs/pinnacle-05-food-and-health/04-cooking-and-preserving/videos/01-cook-it-right-keep-it-safe-cooking-and-preserving-food",
-  "thumb": ""
- },
- {
   "slug": "food-health-chapter-revision",
   "review": true,
   "title": "Food and Health: Chapter Revision Quiz",
