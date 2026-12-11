@@ -22,7 +22,7 @@
   "chapter": "Our Sky",
   "levels": 10,
   "items": 78,
-  "order": "subjects/science-evs/10-our-sky/01-sky-morning-to-night/videos/01-the-sky-from-morning-to-night",
+  "order": "subjects/science-evs/10-our-sky/01-the-sky-from-morning-to-night",
   "thumb": "/assets/thumbs/the-sky-from-morning-to-night.jpg?v=1796040674"
  },
  {
@@ -35,7 +35,7 @@
   "chapter": "Our Sky",
   "levels": 10,
   "items": 72,
-  "order": "subjects/science-evs/10-our-sky/02-sun-journey-and-shadows/videos/01-why-your-shadow-changes",
+  "order": "subjects/science-evs/10-our-sky/02-why-your-shadow-changes",
   "thumb": "/assets/thumbs/why-your-shadow-changes.jpg?v=1796040674"
  },
  {
@@ -48,7 +48,7 @@
   "chapter": "Our Sky",
   "levels": 11,
   "items": 71,
-  "order": "subjects/science-evs/10-our-sky/03-sundials-and-shadow-play/videos/01-a-clock-made-of-shadows",
+  "order": "subjects/science-evs/10-our-sky/03-a-clock-made-of-shadows",
   "thumb": "/assets/thumbs/a-clock-made-of-shadows.jpg?v=1796040674"
  },
  {
@@ -61,7 +61,7 @@
   "chapter": "Our Sky",
   "levels": 10,
   "items": 72,
-  "order": "subjects/science-evs/10-our-sky/04-moon-changing-face/videos/01-the-moons-changing-face",
+  "order": "subjects/science-evs/10-our-sky/04-the-moons-changing-face",
   "thumb": "/assets/thumbs/the-moons-changing-face.jpg?v=1796040674"
  },
  {
@@ -74,7 +74,7 @@
   "chapter": "Our Sky",
   "levels": 11,
   "items": 81,
-  "order": "subjects/science-evs/10-our-sky/05-stars-and-chandrayaan/videos/01-stars-and-indias-trip-to-the-moon",
+  "order": "subjects/science-evs/10-our-sky/05-stars-and-indias-trip-to-the-moon",
   "thumb": "/assets/thumbs/stars-and-indias-trip-to-the-moon.jpg?v=1796040674"
  },
  {
@@ -100,7 +100,7 @@
   "chapter": "Adaptations in Animals",
   "levels": 11,
   "items": 87,
-  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/01-desert-and-ice/videos/01-built-for-the-extremes",
+  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/01-built-for-the-extremes",
   "thumb": "/assets/thumbs/built-for-the-extremes.jpg?v=1796040674"
  },
  {
@@ -113,7 +113,7 @@
   "chapter": "Adaptations in Animals",
   "levels": 10,
   "items": 81,
-  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/02-water-trees-air/videos/01-swim-climb-fly",
+  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/02-swim-climb-fly",
   "thumb": "/assets/thumbs/swim-climb-fly.jpg?v=1796040674"
  },
  {
@@ -126,7 +126,7 @@
   "chapter": "Adaptations in Animals",
   "levels": 9,
   "items": 89,
-  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/03-food/videos/01-teeth-beaks-and-claws",
+  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/03-teeth-beaks-and-claws",
   "thumb": "/assets/thumbs/teeth-beaks-and-claws.jpg?v=1796040674"
  },
  {
@@ -139,7 +139,7 @@
   "chapter": "Adaptations in Animals",
   "levels": 12,
   "items": 96,
-  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/04-protection/videos/01-hide-spike-or-squirt",
+  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/04-hide-spike-or-squirt",
   "thumb": "/assets/thumbs/hide-spike-or-squirt.jpg?v=1796040674"
  },
  {
@@ -152,7 +152,7 @@
   "chapter": "Adaptations in Animals",
   "levels": 12,
   "items": 89,
-  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/05-behaviour/videos/01-travel-sleep-stick-together",
+  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/05-travel-sleep-stick-together",
   "thumb": "/assets/thumbs/travel-sleep-stick-together.jpg?v=1796040674"
  },
  {
@@ -165,7 +165,7 @@
   "chapter": "Adaptations in Animals",
   "levels": 8,
   "items": 60,
-  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/06-animals-in-danger/videos/01-animals-in-danger-and-how-we-help",
+  "order": "subjects/science-evs/pinnacle-03-adaptations-in-animals/06-animals-in-danger-and-how-we-help",
   "thumb": "/assets/thumbs/animals-in-danger-and-how-we-help.jpg?v=1796333002"
  },
  {
@@ -191,7 +191,7 @@
   "chapter": "Reproduction in Animals",
   "levels": 6,
   "items": 43,
-  "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/01-birds-and-eggs/videos/01-inside-an-egg-how-birds-start-life",
+  "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/01-inside-an-egg-how-birds-start-life",
   "thumb": "/assets/thumbs/inside-an-egg-how-birds-start-life.jpg?v=1796464708"
  },
  {
@@ -204,7 +204,7 @@
   "chapter": "Reproduction in Animals",
   "levels": 4,
   "items": 28,
-  "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/02-metamorphosis-frogs-and-insects/videos/01-total-transformation-metamorphosis-in-frogs-and-insects",
+  "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/02-total-transformation-metamorphosis-in-frogs-and-insects",
   "thumb": "/assets/thumbs/total-transformation-metamorphosis-in-frogs-and-insects.jpg?v=1796464708"
  },
  {
@@ -217,7 +217,7 @@
   "chapter": "Reproduction in Animals",
   "levels": 4,
   "items": 30,
-  "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/03-fish-and-reptiles/videos/01-eggs-without-a-nest-fish-and-reptiles",
+  "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/03-eggs-without-a-nest-fish-and-reptiles",
   "thumb": "/assets/thumbs/eggs-without-a-nest-fish-and-reptiles.jpg?v=1796560552"
  },
  {
@@ -230,7 +230,7 @@
   "chapter": "Reproduction in Animals",
   "levels": 5,
   "items": 46,
-  "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/04-mammals-and-marsupials/videos/01-born-alive-mammals-and-marsupials",
+  "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/04-born-alive-mammals-and-marsupials",
   "thumb": "/assets/thumbs/born-alive-mammals-and-marsupials.jpg?v=1796500338"
  },
  {
@@ -245,6 +245,19 @@
   "items": 27,
   "order": "subjects/science-evs/pinnacle-04-reproduction-in-animals/chapter-review",
   "thumb": ""
+ },
+ {
+  "slug": "fuel-build-and-protect",
+  "review": false,
+  "title": "Fuel, Build and Protect",
+  "video": "https://www.youtube.com/watch?v=Climq-YoASQ",
+  "pdf": "/quiz/fuel-build-and-protect/#print",
+  "mascot": "🥗",
+  "chapter": "Food and Health",
+  "levels": 5,
+  "items": 43,
+  "order": "subjects/science-evs/pinnacle-05-food-and-health/01-fuel-build-and-protect",
+  "thumb": "/assets/thumbs/fuel-build-and-protect.jpg?v=1796654194"
  },
  {
   "slug": "fuel-for-the-body-carbohydrates-and-fats",
@@ -310,18 +323,5 @@
   "items": 30,
   "order": "subjects/science-evs/pinnacle-05-food-and-health/chapter-review",
   "thumb": ""
- },
- {
-  "slug": "fuel-build-and-protect",
-  "review": false,
-  "title": "Fuel, Build and Protect",
-  "video": "https://www.youtube.com/watch?v=Climq-YoASQ",
-  "pdf": "/quiz/fuel-build-and-protect/#print",
-  "mascot": "🥗",
-  "chapter": "Food and Health",
-  "levels": 5,
-  "items": 43,
-  "order": "subjects/science-evs/pinnacle-05-food-and-health/part-1-fuel-build-and-protect/videos/01-fuel-build-and-protect",
-  "thumb": "/assets/thumbs/fuel-build-and-protect.jpg?v=1796654194"
  }
 ]
