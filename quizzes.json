@@ -260,6 +260,19 @@
   "thumb": "/assets/thumbs/fuel-build-and-protect.jpg?v=1796654194"
  },
  {
+  "slug": "water-roughage-and-balanced-diet",
+  "review": false,
+  "title": "What Makes a Balanced Plate?",
+  "video": "",
+  "pdf": "/quiz/water-roughage-and-balanced-diet/#print",
+  "mascot": "🥗",
+  "chapter": "Food and Health",
+  "levels": 5,
+  "items": 42,
+  "order": "subjects/science-evs/pinnacle-05-food-and-health/02-water-roughage-and-balanced-diet",
+  "thumb": "/assets/thumbs/water-roughage-and-balanced-diet.jpg?v=1797007758"
+ },
+ {
   "slug": "food-health-chapter-revision",
   "review": true,
   "title": "Food and Health: Chapter Revision Quiz",
