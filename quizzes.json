@@ -273,6 +273,19 @@
   "thumb": "/assets/thumbs/water-roughage-and-balanced-diet.jpg?v=1797007758"
  },
  {
+  "slug": "cooking-and-keeping-food-safe",
+  "review": false,
+  "title": "Why Does Food Go Bad?",
+  "video": "",
+  "pdf": "/quiz/cooking-and-keeping-food-safe/#print",
+  "mascot": "🍲",
+  "chapter": "Food and Health",
+  "levels": 5,
+  "items": 43,
+  "order": "subjects/science-evs/pinnacle-05-food-and-health/03-cooking-and-keeping-food-safe",
+  "thumb": "/assets/thumbs/cooking-and-keeping-food-safe.jpg?v=1797173127"
+ },
+ {
   "slug": "food-health-chapter-revision",
   "review": true,
   "title": "Food and Health: Chapter Revision Quiz",
