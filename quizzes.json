@@ -286,6 +286,19 @@
   "thumb": "/assets/thumbs/cooking-and-keeping-food-safe.jpg?v=1797173127"
  },
  {
+  "slug": "from-farm-to-plate",
+  "review": false,
+  "title": "How Does a Grain of Rice Reach Your Plate?",
+  "video": "",
+  "pdf": "/quiz/from-farm-to-plate/#print",
+  "mascot": "🌾",
+  "chapter": "Food and Health",
+  "levels": 3,
+  "items": 17,
+  "order": "subjects/science-evs/pinnacle-05-food-and-health/04-from-farm-to-plate",
+  "thumb": "/assets/thumbs/from-farm-to-plate.jpg?v=1797699578"
+ },
+ {
   "slug": "food-health-chapter-revision",
   "review": true,
   "title": "Food and Health: Chapter Revision Quiz",
