@@ -310,5 +310,18 @@
   "items": 30,
   "order": "subjects/science-evs/pinnacle-05-food-and-health/chapter-review",
   "thumb": ""
+ },
+ {
+  "slug": "star-planet-moon",
+  "review": false,
+  "title": "What Is the Difference Between a Star, a Planet and a Moon?",
+  "video": "",
+  "pdf": "/quiz/star-planet-moon/#print",
+  "mascot": "🪐",
+  "chapter": "Our Universe",
+  "levels": 3,
+  "items": 20,
+  "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/01-star-planet-moon",
+  "thumb": "/assets/thumbs/star-planet-moon.jpg?v=1797785688"
  }
 ]
