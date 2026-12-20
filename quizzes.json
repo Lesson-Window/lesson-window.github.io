@@ -322,6 +322,19 @@
   "levels": 3,
   "items": 20,
   "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/01-star-planet-moon",
-  "thumb": "/assets/thumbs/star-planet-moon.jpg?v=1797785688"
+  "thumb": "/assets/thumbs/star-planet-moon.jpg?v=1797795044"
+ },
+ {
+  "slug": "rocky-planets",
+  "review": false,
+  "title": "What Are the Four Planets Closest to the Sun Like?",
+  "video": "",
+  "pdf": "/quiz/rocky-planets/#print",
+  "mascot": "🪨",
+  "chapter": "Our Universe",
+  "levels": 3,
+  "items": 20,
+  "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/02-rocky-planets",
+  "thumb": "/assets/thumbs/rocky-planets.jpg?v=1797795044"
  }
 ]
