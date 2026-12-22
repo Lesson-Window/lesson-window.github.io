@@ -349,5 +349,18 @@
   "items": 21,
   "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/03-giant-planets",
   "thumb": "/assets/thumbs/giant-planets.jpg?v=1797873052"
+ },
+ {
+  "slug": "inside-the-earth",
+  "review": false,
+  "title": "What Is Inside the Earth Under Your Feet?",
+  "video": "",
+  "pdf": "/quiz/inside-the-earth/#print",
+  "mascot": "🌍",
+  "chapter": "Our Universe",
+  "levels": 5,
+  "items": 36,
+  "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/04-inside-the-earth",
+  "thumb": "/assets/thumbs/inside-the-earth.jpg?v=1797951076"
  }
 ]
