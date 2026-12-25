@@ -375,5 +375,18 @@
   "items": 36,
   "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/04-inside-the-earth",
   "thumb": "/assets/thumbs/inside-the-earth.jpg?v=1797951076"
+ },
+ {
+  "slug": "day-and-night",
+  "review": false,
+  "title": "Why Do We Have Day and Night?",
+  "video": "",
+  "pdf": "/quiz/day-and-night/#print",
+  "mascot": "🌍",
+  "chapter": "Our Universe",
+  "levels": 5,
+  "items": 38,
+  "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/05-day-and-night",
+  "thumb": "/assets/thumbs/day-and-night.jpg?v=1798195676"
  }
 ]
