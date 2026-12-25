@@ -388,5 +388,18 @@
   "items": 38,
   "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/05-day-and-night",
   "thumb": "/assets/thumbs/day-and-night.jpg?v=1798195676"
+ },
+ {
+  "slug": "year-and-seasons",
+  "review": false,
+  "title": "Why Does the Weather Change Through the Year?",
+  "video": "",
+  "pdf": "/quiz/year-and-seasons/#print",
+  "mascot": "🌍",
+  "chapter": "Our Universe",
+  "levels": 6,
+  "items": 41,
+  "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/06-year-and-seasons",
+  "thumb": "/assets/thumbs/year-and-seasons.jpg?v=1798217207"
  }
 ]
