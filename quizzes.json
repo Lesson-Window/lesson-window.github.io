@@ -312,6 +312,19 @@
   "thumb": ""
  },
  {
+  "slug": "two-sets-four-types",
+  "review": false,
+  "title": "Why Do We Have Two Sets of Teeth? Types of Teeth",
+  "video": "",
+  "pdf": "/quiz/two-sets-four-types/#print",
+  "mascot": "🦷",
+  "chapter": "Teeth and Digestion",
+  "levels": 7,
+  "items": 50,
+  "order": "subjects/science-evs/pinnacle-06-teeth-and-digestion/01-two-sets-four-types",
+  "thumb": "/assets/thumbs/two-sets-four-types.jpg?v=1798269501"
+ },
+ {
   "slug": "keep-teeth-healthy",
   "review": false,
   "title": "How Do Cavities Form? How to Brush Your Teeth",
