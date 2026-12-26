@@ -312,6 +312,19 @@
   "thumb": ""
  },
  {
+  "slug": "keep-teeth-healthy",
+  "review": false,
+  "title": "How Do Cavities Form? How to Brush Your Teeth",
+  "video": "",
+  "pdf": "/quiz/keep-teeth-healthy/#print",
+  "mascot": "🦷",
+  "chapter": "Teeth and Digestion",
+  "levels": 6,
+  "items": 41,
+  "order": "subjects/science-evs/pinnacle-06-teeth-and-digestion/02-keep-teeth-healthy",
+  "thumb": "/assets/thumbs/keep-teeth-healthy.jpg?v=1798269057"
+ },
+ {
   "slug": "teeth-and-digestion-chapter-revision",
   "review": true,
   "title": "Teeth and Digestion: Chapter Revision Quiz",
