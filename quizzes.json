@@ -364,6 +364,19 @@
   "thumb": "/assets/thumbs/stomach-and-intestines.jpg?v=1798622319"
  },
  {
+  "slug": "friends-and-foes",
+  "review": false,
+  "title": "Are All Microbes Bad? Helpful and Harmful Microbes",
+  "video": "",
+  "pdf": "/quiz/friends-and-foes/#print",
+  "mascot": "🦠",
+  "chapter": "Teeth and Digestion",
+  "levels": 6,
+  "items": 43,
+  "order": "subjects/science-evs/pinnacle-06-teeth-and-digestion/05-friends-and-foes",
+  "thumb": "/assets/thumbs/friends-and-foes.jpg?v=1798625255"
+ },
+ {
   "slug": "teeth-and-digestion-chapter-revision",
   "review": true,
   "title": "Teeth and Digestion: Chapter Revision Quiz",
