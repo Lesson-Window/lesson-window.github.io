@@ -338,6 +338,32 @@
   "thumb": "/assets/thumbs/keep-teeth-healthy.jpg?v=1798269057"
  },
  {
+  "slug": "digestion-in-the-mouth",
+  "review": false,
+  "title": "What Happens to Food in Your Mouth? Saliva and Chewing",
+  "video": "",
+  "pdf": "/quiz/digestion-in-the-mouth/#print",
+  "mascot": "🍚",
+  "chapter": "Teeth and Digestion",
+  "levels": 6,
+  "items": 40,
+  "order": "subjects/science-evs/pinnacle-06-teeth-and-digestion/03-digestion-in-the-mouth",
+  "thumb": "/assets/thumbs/digestion-in-the-mouth.jpg?v=1798622317"
+ },
+ {
+  "slug": "stomach-and-intestines",
+  "review": false,
+  "title": "Where Does Food Go After You Swallow? Stomach and Intestines",
+  "video": "",
+  "pdf": "/quiz/stomach-and-intestines/#print",
+  "mascot": "🥗",
+  "chapter": "Teeth and Digestion",
+  "levels": 6,
+  "items": 41,
+  "order": "subjects/science-evs/pinnacle-06-teeth-and-digestion/04-stomach-and-intestines",
+  "thumb": "/assets/thumbs/stomach-and-intestines.jpg?v=1798622319"
+ },
+ {
   "slug": "teeth-and-digestion-chapter-revision",
   "review": true,
   "title": "Teeth and Digestion: Chapter Revision Quiz",
