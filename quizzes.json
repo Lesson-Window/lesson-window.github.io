@@ -481,6 +481,32 @@
   "thumb": ""
  },
  {
+  "slug": "what-is-the-environment",
+  "review": false,
+  "title": "What Is Your Environment?",
+  "video": "",
+  "pdf": "/quiz/what-is-the-environment/#print",
+  "mascot": "🐿️",
+  "chapter": "Our Environment and Pollution",
+  "levels": 8,
+  "items": 57,
+  "order": "subjects/science-evs/pinnacle-10-environment-and-pollution/01-what-is-the-environment",
+  "thumb": "/assets/thumbs/what-is-the-environment.jpg?v=1798837094"
+ },
+ {
+  "slug": "air-pollution",
+  "review": false,
+  "title": "Why Is the Air Dirty? Air Pollution",
+  "video": "",
+  "pdf": "/quiz/air-pollution/#print",
+  "mascot": "🌳",
+  "chapter": "Our Environment and Pollution",
+  "levels": 7,
+  "items": 48,
+  "order": "subjects/science-evs/pinnacle-10-environment-and-pollution/02-air-pollution",
+  "thumb": "/assets/thumbs/air-pollution.jpg?v=1798837094"
+ },
+ {
   "slug": "land-pollution-and-soil",
   "review": false,
   "title": "Why Does Soil Get Sick? Land Pollution and Soil",
