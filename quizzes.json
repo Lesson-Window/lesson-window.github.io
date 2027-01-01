@@ -468,6 +468,19 @@
   "thumb": "/assets/thumbs/year-and-seasons.jpg?v=1798217207"
  },
  {
+  "slug": "our-universe-chapter-revision",
+  "review": true,
+  "title": "Our Universe: Chapter Revision Quiz",
+  "video": "",
+  "pdf": "/quiz/our-universe-chapter-revision/#print",
+  "mascot": "🪐",
+  "chapter": "Our Universe",
+  "levels": 6,
+  "items": 62,
+  "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/chapter-review",
+  "thumb": ""
+ },
+ {
   "slug": "land-pollution-and-soil",
   "review": false,
   "title": "Why Does Soil Get Sick? Land Pollution and Soil",
