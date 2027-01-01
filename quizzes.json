@@ -466,5 +466,31 @@
   "items": 41,
   "order": "subjects/science-evs/pinnacle-09-our-universe-solar-system/06-year-and-seasons",
   "thumb": "/assets/thumbs/year-and-seasons.jpg?v=1798217207"
+ },
+ {
+  "slug": "land-pollution-and-soil",
+  "review": false,
+  "title": "Why Does Soil Get Sick? Land Pollution and Soil",
+  "video": "",
+  "pdf": "/quiz/land-pollution-and-soil/#print",
+  "mascot": "🌱",
+  "chapter": "Our Environment and Pollution",
+  "levels": 7,
+  "items": 46,
+  "order": "subjects/science-evs/pinnacle-10-environment-and-pollution/03-land-pollution-and-soil",
+  "thumb": "/assets/thumbs/land-pollution-and-soil.jpg?v=1798827446"
+ },
+ {
+  "slug": "water-pollution",
+  "review": false,
+  "title": "Why Is the River Dirty? Water Pollution",
+  "video": "",
+  "pdf": "/quiz/water-pollution/#print",
+  "mascot": "💧",
+  "chapter": "Our Environment and Pollution",
+  "levels": 7,
+  "items": 49,
+  "order": "subjects/science-evs/pinnacle-10-environment-and-pollution/04-water-pollution",
+  "thumb": "/assets/thumbs/water-pollution.jpg?v=1798827447"
  }
 ]
